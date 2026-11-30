@@ -1,0 +1,19 @@
+---
+import Figure from "./Figure.astro";
+interface Props {
+  name: string;
+  end: number;
+  label: string;
+}
+const { name, end, label } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, "");
+---
+<Figure width="full" class="sysfig">
+  <div class="method clip">
+    <video class="method-video" src={`${base}/video/empira-${name}.mp4`} poster={`${base}/video/empira-${name}-poster.jpg`}
+      muted playsinline preload="metadata" data-end={end} aria-label={label}></video>
+    <img class="clip-still" src={`${base}/video/empira-${name}-end.jpg`} alt="" hidden />
+    <button class="copy clip-replay" type="button" hidden>Replay</button>
+  </div>
+  <Fragment slot="caption"><slot /></Fragment>
+</Figure>

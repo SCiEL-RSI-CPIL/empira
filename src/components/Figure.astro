@@ -1,0 +1,27 @@
+---
+interface Props {
+  id?: string;
+  title?: string;
+  sub?: string;
+  width?: "col" | "wide" | "full";
+  stage?: boolean;
+  class?: string;
+}
+const { id, title, sub, width = "wide", stage = false, class: cls = "" } = Astro.props;
+const hasControls = Astro.slots.has("controls");
+---
+<figure id={id} class:list={["figure", width !== "col" && width, stage && "stage-wrap", cls]}>
+  {(title || hasControls) && (
+    <div class="figbar">
+      {title && (
+        <div>
+          <p class="ftitle">{title}</p>
+          {sub && <p class="fsub" set:html={sub} />}
+        </div>
+      )}
+      {hasControls && <div class="segs"><slot name="controls" /></div>}
+    </div>
+  )}
+  {stage ? <div class="stage stage-pad"><slot /></div> : <slot />}
+  {Astro.slots.has("caption") && <figcaption><slot name="caption" /></figcaption>}
+</figure>

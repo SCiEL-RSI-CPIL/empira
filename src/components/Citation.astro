@@ -1,0 +1,15 @@
+---
+import { BIBTEX_AUTHORS, SITE } from "../data/site";
+const bib = `@misc{cpil2026empira,
+  title  = {Let Them Predict Novel Facts: An Independent Arena
+            for Self-Improving AI on the Stream of Science},
+  author = {${BIBTEX_AUTHORS}},
+  year   = {2026},
+  note   = {Paper in preparation},
+  url    = {${SITE.repo}}
+}`;
+---
+<div class="bibwrap">
+  <pre class="bib" id="bibtex">{bib}</pre>
+  <button class="copy" type="button" data-copy="bibtex">Copy</button>
+</div>

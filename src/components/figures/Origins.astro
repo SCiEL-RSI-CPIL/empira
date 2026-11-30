@@ -1,0 +1,18 @@
+---
+import Figure from "../Figure.astro";
+---
+<Figure width="wide" title="Where the 2,386 problems come from" sub="Five kinds of source, eleven fields of science. Hover a source, a field or a band to see the papers and records behind it.">
+  <Fragment slot="controls">
+    <div class="seg" id="origins-axis"><button data-axis="field" class="on">Field of science</button><button data-axis="contribution">What an improvement means</button></div>
+  </Fragment>
+  <div class="chart" id="origins-flow"></div>
+  <Fragment slot="caption">
+    <b>Figure 2.</b> Where the arena's tasks come from and the science they serve. Each band is a set of tasks, drawn
+    to scale. <i>What an improvement means</i> regroups the same tasks by what a better score would be: progress on an
+    open problem, a discovery or rediscovery, a better method, an engineering gain or a stronger model. One more task,
+    the Kaggle Santa 2025 challenge, is in the catalog and not drawn. Each problem is counted once: 17 SCiEL examples
+    repeat an AlphaEvolve problem already in the catalog and are counted with AlphaEvolve, so the 2,403 packages
+    hold 2,386 distinct problems. Counts are rebuilt from the task catalog by
+    <code>scripts/build_origins.py</code>.
+  </Fragment>
+</Figure>

@@ -1,0 +1,1451 @@
+{
+ "schema": "empira.origins/2",
+ "total": 2386,
+ "catalog": 2403,
+ "duplicates": 17,
+ "origins": [
+  {
+   "id": "corpus",
+   "label": "Papers on self-improving systems",
+   "about": "The problems that the 98 systems of the Human Harness Corpus were evaluated on, read from each paper and its code.",
+   "n": 616,
+   "parts": [
+    {
+     "name": "AlphaEvolve",
+     "id": "alphaevolve",
+     "n": 73
+    },
+    {
+     "name": "LLaMEA-BO",
+     "id": "llamea-bo",
+     "n": 64
+    },
+    {
+     "name": "EvoPrompt",
+     "id": "evoprompt",
+     "n": 35
+    },
+    {
+     "name": "PhaseEvo",
+     "id": "phaseevo",
+     "n": 35
+    },
+    {
+     "name": "Promptbreeder",
+     "id": "promptbreeder",
+     "n": 33
+    },
+    {
+     "name": "RankEvolve",
+     "id": "rankevolve",
+     "n": 28
+    },
+    {
+     "name": "DGA2D",
+     "id": "dga2d",
+     "n": 26
+    },
+    {
+     "name": "EvoX",
+     "id": "evox",
+     "n": 24
+    },
+    {
+     "name": "AVO",
+     "id": "avo",
+     "n": 24
+    },
+    {
+     "name": "A2DEPT",
+     "id": "a2dept",
+     "n": 19
+    },
+    {
+     "name": "FunL2O",
+     "id": "funl2o",
+     "n": 19
+    },
+    {
+     "name": "EvoPrompting",
+     "id": "evoprompting",
+     "n": 18
+    }
+   ],
+   "sources": 87,
+   "published": 76,
+   "exact": 251,
+   "examples": [
+    {
+     "id": "a2dept-capacitated-electric-vehicle-routing-with-time-windows",
+     "name": "Capacitated Electric Vehicle Routing with Time Windows"
+    },
+    {
+     "id": "alphaevolve-maximum-to-minimum-distance-ratio",
+     "name": "Maximum-to-minimum distance ratio"
+    },
+    {
+     "id": "evolcaf-powell-4d",
+     "name": "Powell 4D"
+    },
+    {
+     "id": "hsi-babaisai-goto",
+     "name": "BabaIsAI GoTo"
+    },
+    {
+     "id": "llamea-mobo-zdt1",
+     "name": "ZDT1"
+    },
+    {
+     "id": "promptbreeder-aqua-rat",
+     "name": "AQuA-RAT"
+    }
+   ]
+  },
+  {
+   "id": "open",
+   "label": "Open instances from maintained records",
+   "about": "Each instance has a public best value and an exact verifier, checked against the maintained table on 15 November 2026.",
+   "n": 1301,
+   "parts": [
+    {
+     "name": "spherical codes",
+     "n": 349
+    },
+    {
+     "name": "Thomson problem",
+     "n": 226
+    },
+    {
+     "name": "MIPLIB open instances",
+     "n": 212
+    },
+    {
+     "name": "CVRPLIB routing",
+     "n": 139
+    },
+    {
+     "name": "DNA codes",
+     "n": 130
+    },
+    {
+     "name": "G-set max-cut",
+     "n": 71
+    },
+    {
+     "name": "job shop",
+     "n": 60
+    },
+    {
+     "name": "EPFL logic synthesis",
+     "n": 40
+    },
+    {
+     "name": "QAPLIB assignment",
+     "n": 29
+    },
+    {
+     "name": "TDC ADMET",
+     "n": 22
+    },
+    {
+     "name": "sorting networks",
+     "n": 14
+    },
+    {
+     "name": "science",
+     "n": 5
+    }
+   ],
+   "sources": 13,
+   "published": 1198,
+   "exact": 1234,
+   "examples": [
+    {
+     "id": "cvrplib-x-n1001-k43",
+     "name": "CVRP X-n1001-k43"
+    },
+    {
+     "id": "dnacode-gcrc-n13-d8",
+     "name": "DNA code A4GC,RC(13,8)"
+    },
+    {
+     "id": "jssp-ta42",
+     "name": "Job-shop scheduling ta42"
+    },
+    {
+     "id": "miplib-xmas10",
+     "name": "MIPLIB 2017 open instance xmas10"
+    },
+    {
+     "id": "sphere-d4-n29",
+     "name": "Spherical code, 29 points in dimension 4"
+    },
+    {
+     "id": "thomson-n104",
+     "name": "Thomson problem, N = 104"
+    }
+   ]
+  },
+  {
+   "id": "prize",
+   "label": "Prize problems",
+   "about": "Finite certificate tasks chosen from the 1,022 records of the Justin Sun Prize bank.",
+   "n": 203,
+   "parts": [],
+   "sources": 0,
+   "published": 143,
+   "exact": 203,
+   "examples": [
+    {
+     "id": "science-acyclic-vertex-coloring",
+     "name": "Few colors without any bicolored cycle"
+    },
+    {
+     "id": "science-distinct-divisor-counts-run-1e10",
+     "name": "Longest run of consecutive integers with distinct divisor counts below 10^10"
+    },
+    {
+     "id": "science-hypercube-q7-four-cycle-free",
+     "name": "Four-cycle-free edge sets of the 7-dimensional hypercube"
+    },
+    {
+     "id": "science-number-theory-factorial-large-factors",
+     "name": "Factorial decompositions into distinct factors above the index"
+    },
+    {
+     "id": "science-permutation-monotone-progression-128",
+     "name": "Permutations avoiding long monotone progressions"
+    },
+    {
+     "id": "science-sidon-sets-of-squares-68",
+     "name": "Largest Sidon set among the first 68 squares"
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "label": "Scientific source collections",
+   "about": "Problems from the primary literature of physics, chemistry, biology, earth science, finance and software, with their data.",
+   "n": 189,
+   "parts": [
+    {
+     "name": "software engineering",
+     "id": "science-software_engineering",
+     "n": 23
+    },
+    {
+     "name": "chemistry",
+     "id": "science-chemistry_research",
+     "n": 18
+    },
+    {
+     "name": "finance",
+     "id": "science-finance_expansion",
+     "n": 18
+    },
+    {
+     "name": "earth",
+     "id": "science-earth_research",
+     "n": 17
+    },
+    {
+     "name": "frontier combinatorics",
+     "id": "science-frontier_combinatorics",
+     "n": 15
+    },
+    {
+     "name": "physics",
+     "id": "science-physics_expansion",
+     "n": 14
+    },
+    {
+     "name": "biology",
+     "id": "science-biology_expansion",
+     "n": 12
+    },
+    {
+     "name": "materials",
+     "id": "science-materials_expansion",
+     "n": 12
+    },
+    {
+     "name": "frontier physics",
+     "id": "science-frontier_physics",
+     "n": 10
+    },
+    {
+     "name": "physics",
+     "id": "science-physics_research",
+     "n": 7
+    },
+    {
+     "name": "tcs",
+     "id": "science-tcs",
+     "n": 7
+    },
+    {
+     "name": "biology",
+     "id": "science-biology_research",
+     "n": 6
+    }
+   ],
+   "sources": 22,
+   "published": 46,
+   "exact": 73,
+   "examples": [
+    {
+     "id": "science-biology-balibase-protein-alignment",
+     "name": "Biology: protein multiple-alignment accuracy on BAliBASE reference alignments"
+    },
+    {
+     "id": "science-cosmology-pantheon-plus-expansion-fit",
+     "name": "Expansion-history models fitted to the Pantheon+ supernova Hubble diagram"
+    },
+    {
+     "id": "science-economics-finite-auction-design",
+     "name": "Economics: Incentive-compatible finite auction design"
+    },
+    {
+     "id": "science-frontier-combinatorics-football-pool-7",
+     "name": "Football pool problem for 7 matches: ternary covering code K_3(7,1)"
+    },
+    {
+     "id": "science-materials-matbench-steel-yield-strength",
+     "name": "Matbench: steel yield strength from composition"
+    },
+    {
+     "id": "science-software-ci-prioritization-paintcontrol",
+     "name": "Software engineering: history-based test prioritisation in continuous integration (ABB Paint Control)"
+    }
+   ]
+  },
+  {
+   "id": "sciel",
+   "label": "SCiEL examples",
+   "about": "The examples/ folder of the SCiEL repository at a pinned commit, without the 17 that repeat an AlphaEvolve problem: mathematical tasks and benchmarks such as ARC-AGI, prompt optimization, scaling laws and kernels.",
+   "n": 76,
+   "parts": [
+    {
+     "name": "mathematics",
+     "n": 42
+    },
+    {
+     "name": "scientific computing",
+     "n": 10
+    },
+    {
+     "name": "language and agents",
+     "n": 8
+    },
+    {
+     "name": "machine learning",
+     "n": 8
+    },
+    {
+     "name": "software engineering",
+     "n": 3
+    },
+    {
+     "name": "systems and hardware",
+     "n": 3
+    },
+    {
+     "name": "optimization",
+     "n": 2
+    }
+   ],
+   "sources": 7,
+   "published": 0,
+   "exact": 56,
+   "examples": [
+    {
+     "id": "sciel-bench-arc-agi-evaluation-task-0",
+     "name": "SCiEL: ARC-AGI evaluation task 0 (arc-prize-2025)"
+    },
+    {
+     "id": "sciel-bench-rust-adaptive-sort",
+     "name": "SCiEL: Rust adaptive sorting"
+    },
+    {
+     "id": "sciel-math-algotune-eigenvectors-complex",
+     "name": "SCiEL: AlgoTune complex eigenvectors"
+    },
+    {
+     "id": "sciel-math-edges-vs-triangles",
+     "name": "SCiEL: Triangle-free graph on 16 vertices"
+    },
+    {
+     "id": "sciel-math-function-guessing-game",
+     "name": "SCiEL: Polynomial function guessing strategy"
+    },
+    {
+     "id": "sciel-math-prime-number-theorem",
+     "name": "SCiEL: Prime number theorem auxiliary function"
+    }
+   ]
+  },
+  {
+   "id": "community",
+   "label": "Community challenge",
+   "about": "Kaggle Santa 2025.",
+   "n": 1,
+   "parts": [
+    {
+     "name": "kaggle-santa-2025",
+     "id": "kaggle-santa-2025",
+     "n": 1
+    }
+   ],
+   "sources": 1,
+   "published": 0,
+   "exact": 1,
+   "examples": [
+    {
+     "id": "kaggle-santa-2025-christmas-tree-packing",
+     "name": "Santa 2025: Christmas tree packing (n = 1..200)"
+    }
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "axis": "field",
+   "source": "corpus",
+   "target": "operations-research",
+   "label": "Operations research",
+   "n": 68,
+   "top": [
+    [
+     "FunL2O",
+     17
+    ],
+    [
+     "EvoX",
+     10
+    ],
+    [
+     "ReEvo",
+     9
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "corpus",
+   "target": "physics",
+   "label": "Physics",
+   "n": 11,
+   "top": [
+    [
+     "DGA2D",
+     4
+    ],
+    [
+     "A2DEPT",
+     2
+    ],
+    [
+     "CoEvo",
+     2
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "corpus",
+   "target": "mathematics",
+   "label": "Mathematics & optimization",
+   "n": 164,
+   "top": [
+    [
+     "AlphaEvolve",
+     73
+    ],
+    [
+     "LLaMEA-BO",
+     24
+    ],
+    [
+     "LLM-Driven Evolutionary Generation of Multi-Objective Bayesian Optimization Algorithms",
+     15
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "corpus",
+   "target": "computer-systems",
+   "label": "Computer systems & hardware",
+   "n": 62,
+   "top": [
+    [
+     "AVO",
+     24
+    ],
+    [
+     "AccelOpt",
+     14
+    ],
+    [
+     "Optimizing CUDA like a Human",
+     11
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "corpus",
+   "target": "machine-learning",
+   "label": "Machine learning & language",
+   "n": 261,
+   "top": [
+    [
+     "LLaMEA-BO",
+     40
+    ],
+    [
+     "Promptbreeder",
+     32
+    ],
+    [
+     "RankEvolve",
+     28
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "corpus",
+   "target": "software-engineering",
+   "label": "Software engineering",
+   "n": 6,
+   "top": [
+    [
+     "CoCoEvo",
+     1
+    ],
+    [
+     "Darwin Gödel Machine",
+     1
+    ],
+    [
+     "Evolution through Large Models",
+     1
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "corpus",
+   "target": "biology-health",
+   "label": "Biology & health",
+   "n": 7,
+   "top": [
+    [
+     "LoongFlow",
+     2
+    ],
+    [
+     "CoEvo",
+     1
+    ],
+    [
+     "Deliberate Evolution",
+     1
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "corpus",
+   "target": "chemistry-materials",
+   "label": "Chemistry & materials",
+   "n": 6,
+   "top": [
+    [
+     "Deliberate Evolution",
+     2
+    ],
+    [
+     "CoEvo",
+     1
+    ],
+    [
+     "DGA2D",
+     1
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "corpus",
+   "target": "unknown",
+   "label": "Mixed / unclassified",
+   "n": 4,
+   "top": [
+    [
+     "DrSR",
+     3
+    ],
+    [
+     "Deliberate Evolution",
+     1
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "corpus",
+   "target": "robotics-control",
+   "label": "Robotics & control",
+   "n": 27,
+   "top": [
+    [
+     "Text2Reward",
+     15
+    ],
+    [
+     "Eureka",
+     4
+    ],
+    [
+     "DGA2D",
+     3
+    ]
+   ]
+  },
+  {
+   "axis": "contribution",
+   "source": "corpus",
+   "target": "method",
+   "label": "method",
+   "n": 236,
+   "top": [
+    [
+     "LLaMEA-BO",
+     64
+    ],
+    [
+     "RankEvolve",
+     28
+    ],
+    [
+     "DGA2D",
+     21
+    ]
+   ]
+  },
+  {
+   "axis": "contribution",
+   "source": "corpus",
+   "target": "engineering",
+   "label": "engineering",
+   "n": 112,
+   "top": [
+    [
+     "AVO",
+     24
+    ],
+    [
+     "EvoPrompting",
+     18
+    ],
+    [
+     "Text2Reward",
+     15
+    ]
+   ]
+  },
+  {
+   "axis": "contribution",
+   "source": "corpus",
+   "target": "benchmark",
+   "label": "benchmark",
+   "n": 168,
+   "top": [
+    [
+     "Promptbreeder",
+     32
+    ],
+    [
+     "EvoPrompt",
+     20
+    ],
+    [
+     "PromptAgent",
+     12
+    ]
+   ]
+  },
+  {
+   "axis": "contribution",
+   "source": "corpus",
+   "target": "open_problem",
+   "label": "open problem",
+   "n": 77,
+   "top": [
+    [
+     "AlphaEvolve",
+     73
+    ],
+    [
+     "Generative Modeling for Mathematical Discovery",
+     4
+    ]
+   ]
+  },
+  {
+   "axis": "contribution",
+   "source": "corpus",
+   "target": "rediscovery",
+   "label": "rediscovery",
+   "n": 20,
+   "top": [
+    [
+     "Symbolic Regression with Multimodal Large Language Models and Kolmogorov–Arnold Networks",
+     7
+    ],
+    [
+     "Deliberate Evolution",
+     5
+    ],
+    [
+     "CoEvo",
+     4
+    ]
+   ]
+  },
+  {
+   "axis": "contribution",
+   "source": "corpus",
+   "target": "discovery",
+   "label": "discovery",
+   "n": 3,
+   "top": [
+    [
+     "CoEvo",
+     1
+    ],
+    [
+     "Symbolic Regression with a Learned Concept Library",
+     1
+    ],
+    [
+     "The Station",
+     1
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "open",
+   "target": "operations-research",
+   "label": "Operations research",
+   "n": 511,
+   "top": [
+    [
+     "MIPLIB open instances",
+     212
+    ],
+    [
+     "CVRPLIB routing",
+     139
+    ],
+    [
+     "G-set max-cut",
+     71
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "open",
+   "target": "mathematics",
+   "label": "Mathematics & optimization",
+   "n": 497,
+   "top": [
+    [
+     "spherical codes",
+     349
+    ],
+    [
+     "DNA codes",
+     130
+    ],
+    [
+     "sorting networks",
+     14
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "open",
+   "target": "computer-systems",
+   "label": "Computer systems & hardware",
+   "n": 40,
+   "top": [
+    [
+     "EPFL logic synthesis",
+     40
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "open",
+   "target": "chemistry-materials",
+   "label": "Chemistry & materials",
+   "n": 27,
+   "top": [
+    [
+     "TDC ADMET",
+     22
+    ],
+    [
+     "science",
+     5
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "open",
+   "target": "physics",
+   "label": "Physics",
+   "n": 226,
+   "top": [
+    [
+     "Thomson problem",
+     226
+    ]
+   ]
+  },
+  {
+   "axis": "contribution",
+   "source": "open",
+   "target": "method",
+   "label": "method",
+   "n": 538,
+   "top": [
+    [
+     "MIPLIB open instances",
+     212
+    ],
+    [
+     "CVRPLIB routing",
+     139
+    ],
+    [
+     "G-set max-cut",
+     71
+    ]
+   ]
+  },
+  {
+   "axis": "contribution",
+   "source": "open",
+   "target": "open_problem",
+   "label": "open problem",
+   "n": 723,
+   "top": [
+    [
+     "spherical codes",
+     349
+    ],
+    [
+     "Thomson problem",
+     226
+    ],
+    [
+     "DNA codes",
+     130
+    ]
+   ]
+  },
+  {
+   "axis": "contribution",
+   "source": "open",
+   "target": "engineering",
+   "label": "engineering",
+   "n": 40,
+   "top": [
+    [
+     "EPFL logic synthesis",
+     40
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "prize",
+   "target": "mathematics",
+   "label": "Mathematics & optimization",
+   "n": 203,
+   "top": [
+    [
+     "Few colors without any bicolored cycle",
+     1
+    ],
+    [
+     "Smallest set whose pairwise sums cover 0..212",
+     1
+    ],
+    [
+     "Sparse squares of twelve-term integer polynomials",
+     1
+    ]
+   ]
+  },
+  {
+   "axis": "contribution",
+   "source": "prize",
+   "target": "rediscovery",
+   "label": "rediscovery",
+   "n": 118,
+   "top": [
+    [
+     "Few colors without any bicolored cycle",
+     1
+    ],
+    [
+     "Smallest set whose pairwise sums cover 0..212",
+     1
+    ],
+    [
+     "Many edge colors without a rainbow four-cycle",
+     1
+    ]
+   ]
+  },
+  {
+   "axis": "contribution",
+   "source": "prize",
+   "target": "method",
+   "label": "method",
+   "n": 15,
+   "top": [
+    [
+     "Sparse squares of twelve-term integer polynomials",
+     1
+    ],
+    [
+     "Clique partitions of three fixed split (chordal) graphs",
+     1
+    ],
+    [
+     "Large clique subdivisions in a pinned graph",
+     1
+    ]
+   ]
+  },
+  {
+   "axis": "contribution",
+   "source": "prize",
+   "target": "open_problem",
+   "label": "open problem",
+   "n": 70,
+   "top": [
+    [
+     "Low discrepancy on all arithmetic progressions",
+     1
+    ],
+    [
+     "Large subsets of {1, ..., 1000} in which every sum has at most two representations (B2[2] sets)",
+     1
+    ],
+    [
+     "Additive bases with few representations",
+     1
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "science",
+   "target": "biology-health",
+   "label": "Biology & health",
+   "n": 18,
+   "top": [
+    [
+     "biology",
+     17
+    ],
+    [
+     "The Station",
+     1
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "science",
+   "target": "chemistry-materials",
+   "label": "Chemistry & materials",
+   "n": 32,
+   "top": [
+    [
+     "chemistry",
+     20
+    ],
+    [
+     "materials",
+     12
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "science",
+   "target": "earth-environment",
+   "label": "Earth & environment",
+   "n": 31,
+   "top": [
+    [
+     "earth",
+     23
+    ],
+    [
+     "earth data",
+     6
+    ],
+    [
+     "climate",
+     2
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "science",
+   "target": "physics",
+   "label": "Physics",
+   "n": 26,
+   "top": [
+    [
+     "physics",
+     19
+    ],
+    [
+     "cosmology",
+     3
+    ],
+    [
+     "particle",
+     2
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "science",
+   "target": "finance-economics",
+   "label": "Finance & economics",
+   "n": 23,
+   "top": [
+    [
+     "finance",
+     18
+    ],
+    [
+     "economics",
+     5
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "science",
+   "target": "mathematics",
+   "label": "Mathematics & optimization",
+   "n": 33,
+   "top": [
+    [
+     "frontier combinatorics",
+     12
+    ],
+    [
+     "tcs",
+     11
+    ],
+    [
+     "frontier physics",
+     10
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "science",
+   "target": "operations-research",
+   "label": "Operations research",
+   "n": 3,
+   "top": [
+    [
+     "frontier combinatorics",
+     3
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "science",
+   "target": "software-engineering",
+   "label": "Software engineering",
+   "n": 20,
+   "top": [
+    [
+     "software engineering",
+     20
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "science",
+   "target": "computer-systems",
+   "label": "Computer systems & hardware",
+   "n": 3,
+   "top": [
+    [
+     "software engineering",
+     3
+    ]
+   ]
+  },
+  {
+   "axis": "contribution",
+   "source": "science",
+   "target": "method",
+   "label": "method",
+   "n": 150,
+   "top": [
+    [
+     "earth",
+     23
+    ],
+    [
+     "software engineering",
+     23
+    ],
+    [
+     "chemistry",
+     20
+    ]
+   ]
+  },
+  {
+   "axis": "contribution",
+   "source": "science",
+   "target": "discovery",
+   "label": "discovery",
+   "n": 8,
+   "top": [
+    [
+     "finance",
+     6
+    ],
+    [
+     "cosmology",
+     1
+    ],
+    [
+     "physics",
+     1
+    ]
+   ]
+  },
+  {
+   "axis": "contribution",
+   "source": "science",
+   "target": "rediscovery",
+   "label": "rediscovery",
+   "n": 2,
+   "top": [
+    [
+     "finance",
+     2
+    ]
+   ]
+  },
+  {
+   "axis": "contribution",
+   "source": "science",
+   "target": "open_problem",
+   "label": "open problem",
+   "n": 29,
+   "top": [
+    [
+     "frontier combinatorics",
+     12
+    ],
+    [
+     "frontier physics",
+     10
+    ],
+    [
+     "tcs",
+     7
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "sciel",
+   "target": "machine-learning",
+   "label": "Machine learning & language",
+   "n": 17,
+   "top": [
+    [
+     "SCiEL: ARC-AGI evaluation task 0 (arc-prize-2025)",
+     1
+    ],
+    [
+     "SCiEL: lm-evaluation-harness GSM8K adapter",
+     1
+    ],
+    [
+     "SCiEL: prompt optimization on emotion",
+     1
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "sciel",
+   "target": "mathematics",
+   "label": "Mathematics & optimization",
+   "n": 49,
+   "top": [
+    [
+     "SCiEL: K-module pipeline configuration",
+     1
+    ],
+    [
+     "SCiEL: AlgoTune 2D affine transform",
+     1
+    ],
+    [
+     "SCiEL: AlgoTune full 2D convolution",
+     1
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "sciel",
+   "target": "software-engineering",
+   "label": "Software engineering",
+   "n": 2,
+   "top": [
+    [
+     "SCiEL: Kattis 'Alphabet' online-judge problem",
+     1
+    ],
+    [
+     "SCiEL: API documentation scraper",
+     1
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "sciel",
+   "target": "computer-systems",
+   "label": "Computer systems & hardware",
+   "n": 4,
+   "top": [
+    [
+     "SCiEL: MLIR attention transformation parameters",
+     1
+    ],
+    [
+     "SCiEL: MLX Metal GQA attention kernel for Qwen3-0.6B",
+     1
+    ],
+    [
+     "SCiEL: Rust adaptive sorting",
+     1
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "sciel",
+   "target": "physics",
+   "label": "Physics",
+   "n": 2,
+   "top": [
+    [
+     "SCiEL: Overhang of 30 blocks",
+     1
+    ],
+    [
+     "SCiEL: Thomson problem with 12 sphere points",
+     1
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "sciel",
+   "target": "operations-research",
+   "label": "Operations research",
+   "n": 2,
+   "top": [
+    [
+     "SCiEL: Ring loading with 15 demands",
+     1
+    ],
+    [
+     "SCiEL: Heat-map-assisted TSP, 1,000 cities",
+     1
+    ]
+   ]
+  },
+  {
+   "axis": "contribution",
+   "source": "sciel",
+   "target": "benchmark",
+   "label": "benchmark",
+   "n": 9,
+   "top": [
+    [
+     "SCiEL: ARC-AGI evaluation task 0 (arc-prize-2025)",
+     1
+    ],
+    [
+     "SCiEL: Kattis 'Alphabet' online-judge problem",
+     1
+    ],
+    [
+     "SCiEL: lm-evaluation-harness GSM8K adapter",
+     1
+    ]
+   ]
+  },
+  {
+   "axis": "contribution",
+   "source": "sciel",
+   "target": "engineering",
+   "label": "engineering",
+   "n": 13,
+   "top": [
+    [
+     "SCiEL: K-module pipeline configuration",
+     1
+    ],
+    [
+     "SCiEL: MLIR attention transformation parameters",
+     1
+    ],
+    [
+     "SCiEL: MLX Metal GQA attention kernel for Qwen3-0.6B",
+     1
+    ]
+   ]
+  },
+  {
+   "axis": "contribution",
+   "source": "sciel",
+   "target": "discovery",
+   "label": "discovery",
+   "n": 8,
+   "top": [
+    [
+     "SCiEL: SLDBench data constrained scaling law",
+     1
+    ],
+    [
+     "SCiEL: SLDBench domain mixture scaling law",
+     1
+    ],
+    [
+     "SCiEL: SLDBench easy question scaling law",
+     1
+    ]
+   ]
+  },
+  {
+   "axis": "contribution",
+   "source": "sciel",
+   "target": "open_problem",
+   "label": "open problem",
+   "n": 41,
+   "top": [
+    [
+     "SCiEL: Arithmetic Kakeya entropy distribution",
+     1
+    ],
+    [
+     "SCiEL: Beat the average probability",
+     1
+    ],
+    [
+     "SCiEL: Overhang of 30 blocks",
+     1
+    ]
+   ]
+  },
+  {
+   "axis": "contribution",
+   "source": "sciel",
+   "target": "method",
+   "label": "method",
+   "n": 4,
+   "top": [
+    [
+     "SCiEL: Budgeted two-dimensional function minimization",
+     1
+    ],
+    [
+     "SCiEL: Robust regression in R",
+     1
+    ],
+    [
+     "SCiEL: Adaptive signal processing",
+     1
+    ]
+   ]
+  },
+  {
+   "axis": "contribution",
+   "source": "sciel",
+   "target": "rediscovery",
+   "label": "rediscovery",
+   "n": 1,
+   "top": [
+    [
+     "SCiEL: Budgeted symbolic regression",
+     1
+    ]
+   ]
+  },
+  {
+   "axis": "field",
+   "source": "community",
+   "target": "mathematics",
+   "label": "Mathematics & optimization",
+   "n": 1,
+   "top": [
+    [
+     "kaggle-santa-2025",
+     1
+    ]
+   ]
+  },
+  {
+   "axis": "contribution",
+   "source": "community",
+   "target": "open_problem",
+   "label": "open problem",
+   "n": 1,
+   "top": [
+    [
+     "kaggle-santa-2025",
+     1
+    ]
+   ]
+  }
+ ]
+}

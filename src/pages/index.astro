@@ -1,0 +1,28 @@
+---
+import Base from "../layouts/Base.astro";
+import Masthead from "../components/Masthead.astro";
+import TocRail from "../components/TocRail.astro";
+import Article from "../content/article.mdx";
+import { SITE } from "../data/site";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  headline: SITE.title,
+  description: SITE.description,
+  publisher: { "@type": "Organization", name: "CPIL Research Group, MBZUAI" },
+  about: "self-improving AI, evaluation",
+  url: SITE.url,
+};
+---
+<Base title={`${SITE.title} · ${SITE.shortTitle}`} current="paper" type="article">
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  <Masthead />
+  <TocRail />
+  <main class="article" id="main">
+    <Article />
+  </main>
+  <script>
+    import "../scripts/main";
+  </script>
+</Base>

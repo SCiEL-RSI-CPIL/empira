@@ -1,0 +1,4423 @@
+{
+ "schema": "empira.frontier/1",
+ "as_of": "2026-09-24",
+ "tasks": 156,
+ "problems": 68,
+ "approaches": [
+  {
+   "name": "People",
+   "kind": "people",
+   "about": "",
+   "url": "",
+   "records": 98,
+   "reached": 98,
+   "problems": 42
+  },
+  {
+   "name": "AlphaEvolve",
+   "kind": "ai",
+   "about": "Google DeepMind; evolutionary coding agent with Gemini",
+   "url": "https://arxiv.org/abs/2506.13131",
+   "records": 35,
+   "reached": 50,
+   "problems": 8
+  },
+  {
+   "name": "SCiEL",
+   "kind": "arena",
+   "about": "",
+   "url": "",
+   "records": 7,
+   "reached": 45,
+   "problems": 6
+  },
+  {
+   "name": "People with AI",
+   "kind": "people",
+   "about": "",
+   "url": "",
+   "records": 3,
+   "reached": 3,
+   "problems": 3
+  },
+  {
+   "name": "FICO Xpress solver",
+   "kind": "solver",
+   "about": "",
+   "url": "",
+   "records": 2,
+   "reached": 2,
+   "problems": 1
+  },
+  {
+   "name": "Matbench leaderboard",
+   "kind": "solver",
+   "about": "",
+   "url": "",
+   "records": 2,
+   "reached": 2,
+   "problems": 2
+  },
+  {
+   "name": "Bianchi, Kwon, Pappu, Zou",
+   "kind": "ai",
+   "about": "",
+   "url": "",
+   "records": 1,
+   "reached": 1,
+   "problems": 1
+  },
+  {
+   "name": "FunSearch",
+   "kind": "ai",
+   "about": "Google DeepMind; program search with an LLM",
+   "url": "https://www.nature.com/articles/s41586-023-06924-6",
+   "records": 1,
+   "reached": 1,
+   "problems": 1
+  },
+  {
+   "name": "Haowei Lin",
+   "kind": "ai",
+   "about": "",
+   "url": "",
+   "records": 1,
+   "reached": 1,
+   "problems": 1
+  },
+  {
+   "name": "Jac2026",
+   "kind": "people",
+   "about": "",
+   "url": "",
+   "records": 1,
+   "reached": 1,
+   "problems": 1
+  },
+  {
+   "name": "Johann Schellhorn",
+   "kind": "people",
+   "about": "",
+   "url": "",
+   "records": 1,
+   "reached": 1,
+   "problems": 1
+  },
+  {
+   "name": "Kir2026",
+   "kind": "people",
+   "about": "",
+   "url": "",
+   "records": 1,
+   "reached": 1,
+   "problems": 1
+  },
+  {
+   "name": "Pinho 2026",
+   "kind": "people",
+   "about": "",
+   "url": "",
+   "records": 1,
+   "reached": 1,
+   "problems": 1
+  },
+  {
+   "name": "SimpleTES",
+   "kind": "ai",
+   "about": "simple test-time evolutionary search",
+   "url": "",
+   "records": 1,
+   "reached": 1,
+   "problems": 1
+  },
+  {
+   "name": "TogetherAI",
+   "kind": "ai",
+   "about": "Together AI research",
+   "url": "",
+   "records": 1,
+   "reached": 1,
+   "problems": 1
+  },
+  {
+   "name": "Weill 2026",
+   "kind": "people",
+   "about": "",
+   "url": "",
+   "records": 1,
+   "reached": 1,
+   "problems": 1
+  },
+  {
+   "name": "TTT-Discover",
+   "kind": "ai",
+   "about": "test-time training of an open model during the search",
+   "url": "https://arxiv.org/abs/2601.16175",
+   "records": 0,
+   "reached": 1,
+   "problems": 0
+  }
+ ],
+ "rows": [
+  {
+   "id": "alphaevolve-circle-packing-in-perimeter-4-rectangle",
+   "problem": "circle-packing-perimeter-four-rectangle",
+   "name": "Circle packing in perimeter-4 rectangle",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": "2.365+",
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 2.365832326862653,
+    "by": "T. Berthold, D. Kamp, G. Mexi, S. Pokutta, I. Polik (global optimization; first reported by FICO in June 2025 as 2.36583237)",
+    "year": 2026
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 2.3658321
+    }
+   ],
+   "statement": "Friedman's table credits the current record for 21 circles in a rectangle of perimeter 4 (2.365+, three decimals shown) to Berthold et al. (January 2026); AlphaEvolve's construction gives 2.3658321.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 2.3641507753217192,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-circle-packing-in-unit-square",
+   "problem": "circle-packing-unit-square",
+   "name": "Circle packing in unit square",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": "2.63598+",
+    "holder": "ai",
+    "by": "Haowei Lin"
+   },
+   "human": {
+    "value": 2.635983060895661,
+    "by": "T. Berthold, D. Kamp, G. Mexi, S. Pokutta, I. Polik (global optimization with FICO Xpress/SCIP; supplement dated before the July 2026 record)",
+    "year": 2026
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 2.635863
+    }
+   ],
+   "statement": "Friedman's table lists 2.63598+ for 26 circles in the unit square (Haowei Lin, July 2026), above AlphaEvolve's 2.635863 (May 2025).",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 2.635983084917491,
+    "status": "matched",
+    "verified": "Re-checked with zero tolerance: all 26 circles lie inside the square and are pairwise disjoint (worst slack +1e-15)."
+   }
+  },
+  {
+   "id": "alphaevolve-circle-packing-in-unit-square-n-32",
+   "problem": "circle-packing-unit-square",
+   "name": "Circle packing in unit square n=32",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": "2.939+",
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 2.939572726664292,
+    "by": "T. Berthold, D. Kamp, G. Mexi, S. Pokutta, I. Polik (global optimization, no LLM)",
+    "year": 2026
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 2.937945
+    }
+   ],
+   "statement": "Friedman's table lists 2.939+ for 32 circles in the unit square (Berthold et al., January 2026), above AlphaEvolve's 2.937945.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 2.9394982065247333,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-erdos-minimum-overlap",
+   "problem": "erdos-minimum-overlap",
+   "name": "Erdos minimum overlap",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 0.380868,
+    "holder": "ai",
+    "by": "SimpleTES"
+   },
+   "human": {
+    "value": 0.380926853433087,
+    "by": "J. K. Haugland (51-step function)",
+    "year": 2016
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 0.380924
+    },
+    {
+     "name": "TTT-Discover",
+     "value": 0.380876
+    },
+    {
+     "name": "SimpleTES",
+     "value": 0.380868
+    }
+   ],
+   "statement": "The best upper bound on the Erdős minimum overlap constant is 0.380868 (SimpleTES, 2026), after AlphaEvolve's 0.380924 and TTT-Discover's 0.380876; the best lower bound is 0.379005 (White 2022).",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 0.3811228060825732,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-first-autocorrelation-inequality",
+   "problem": "first-autocorrelation-inequality",
+   "name": "First autocorrelation inequality",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 1.502862,
+    "holder": "ai",
+    "by": "TogetherAI"
+   },
+   "human": {
+    "value": 1.50972,
+    "by": "M. Matolcsi and C. Vinuesa (208-step function; the abstract states the rounded bound 1.5098)",
+    "year": 2009
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 1.5053
+    },
+    {
+     "name": "TogetherAI",
+     "value": 1.502862
+    }
+   ],
+   "statement": "The best upper bound on this autocorrelation constant is 1.502862 (TogetherAI, 2026), after AlphaEvolve's 1.5053 (May 2025) and 1.503164 (December 2025); the best lower bound is 1.2802.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 1.5173315719827123,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-heilbronn-convex-regions",
+   "problem": "heilbronn-convex-region",
+   "name": "Heilbronn convex regions",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 0.030936889,
+    "holder": "ai",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 0.0306,
+    "by": "best value before AlphaEvolve on Friedman's Packing Center (holder not transcribed in the AlphaEvolve paper)",
+    "year": null
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 0.030936889
+    }
+   ],
+   "statement": "AlphaEvolve's 13-point configuration (minimum triangle area 0.0309 of the convex hull area) improved Cantrell's construction; no later record was found in the reviewed sources.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 0.028846536976091595,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-heilbronn-convex-regions-n-14",
+   "problem": "heilbronn-convex-region",
+   "name": "Heilbronn convex regions n=14",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 0.027835571,
+    "holder": "ai",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 0.0277,
+    "by": "best value before AlphaEvolve on Friedman's Packing Center (holder not transcribed in the AlphaEvolve paper)",
+    "year": null
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 0.027835571
+    }
+   ],
+   "statement": "AlphaEvolve's 14-point configuration (minimum triangle area 0.0278 of the convex hull area) improved Cantrell's construction; no later record was found in the reviewed sources.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 0.025866883045613187,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-heilbronn-triangles",
+   "problem": "heilbronn-triangle",
+   "name": "Heilbronn triangles",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 0.03652989,
+    "holder": "ai",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 0.036,
+    "by": "best value before AlphaEvolve on Friedman's Packing Center (holder not transcribed in the AlphaEvolve paper)",
+    "year": null
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 0.03652989
+    }
+   ],
+   "statement": "AlphaEvolve's 11 points in a unit-area equilateral triangle have minimum triangle area 0.0365, improving the value on Friedman's Heilbronn page; no later record was found in the reviewed sources.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 0.03648824476458341,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-kissing-number-in-dimension-11",
+   "problem": "kissing-number",
+   "name": "Kissing number in dimension 11",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 604,
+    "holder": "ai",
+    "by": "Bianchi, Kwon, Pappu, Zou"
+   },
+   "human": {
+    "value": 592,
+    "by": "M. Ganzhinov (highly symmetric configurations; arXiv 2022, Linear Algebra Appl. 2025)",
+    "year": 2022
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 593.0
+    }
+   ],
+   "statement": "Cohn's table lists 604 <= kappa(11) <= 868; the lower bound 604 (Bianchi, Kwon, Pappu and Zou 2026) supersedes AlphaEvolve's 593 (2025).",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 582.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-2-10",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,2,10",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 35,
+    "holder": "human",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 35,
+    "by": "J. E. Hopcroft and L. R. Kerr (rank ceil(7n/2) for <2,2,n>), attained by Strassen's 1969 scheme",
+    "year": 1971
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 35.0
+    }
+   ],
+   "statement": "The best known rank of <2x2x10> is ceil(7n/2) = 35 (Hopcroft and Kerr, 1971), which AlphaEvolve's published decomposition (35, real half integers) matches. The bound is exact over the two-element field, but over other fields exact ranks are known only for n <= 3 (Bläser's survey), so optimality over this task's coefficient domain is not established.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 35.0,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-2-11",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,2,11",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 39,
+    "holder": "human",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 39,
+    "by": "J. E. Hopcroft and L. R. Kerr (rank ceil(7n/2) for <2,2,n>), attained by Strassen's 1969 scheme",
+    "year": 1971
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 39.0
+    }
+   ],
+   "statement": "The best known rank of <2x2x11> is ceil(7n/2) = 39 (Hopcroft and Kerr, 1971), which AlphaEvolve's published decomposition (39, real half integers) matches. The bound is exact over the two-element field, but over other fields exact ranks are known only for n <= 3 (Bläser's survey), so optimality over this task's coefficient domain is not established.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 39.0,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-2-12",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,2,12",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 42,
+    "holder": "human",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 42,
+    "by": "J. E. Hopcroft and L. R. Kerr (rank ceil(7n/2) for <2,2,n>), attained by Strassen's 1969 scheme",
+    "year": 1971
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 42.0
+    }
+   ],
+   "statement": "The best known rank of <2x2x12> is ceil(7n/2) = 42 (Hopcroft and Kerr, 1971), which AlphaEvolve's published decomposition (42, real half integers) matches. The bound is exact over the two-element field, but over other fields exact ranks are known only for n <= 3 (Bläser's survey), so optimality over this task's coefficient domain is not established.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 42.0,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-2-13",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,2,13",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 46,
+    "holder": "human",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 46,
+    "by": "J. E. Hopcroft and L. R. Kerr (rank ceil(7n/2) for <2,2,n>), attained by Strassen's 1969 scheme",
+    "year": 1971
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 46.0
+    }
+   ],
+   "statement": "The best known rank of <2x2x13> is ceil(7n/2) = 46 (Hopcroft and Kerr, 1971), which AlphaEvolve's published decomposition (46, real half integers) matches. The bound is exact over the two-element field, but over other fields exact ranks are known only for n <= 3 (Bläser's survey), so optimality over this task's coefficient domain is not established.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 46.0,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-2-14",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,2,14",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 49,
+    "holder": "human",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 49,
+    "by": "J. E. Hopcroft and L. R. Kerr (rank ceil(7n/2) for <2,2,n>), attained by Strassen's 1969 scheme",
+    "year": 1971
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 49.0
+    }
+   ],
+   "statement": "The best known rank of <2x2x14> is ceil(7n/2) = 49 (Hopcroft and Kerr, 1971), which AlphaEvolve's published decomposition (49, real half integers) matches. The bound is exact over the two-element field, but over other fields exact ranks are known only for n <= 3 (Bläser's survey), so optimality over this task's coefficient domain is not established.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 49.0,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-2-15",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,2,15",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 53,
+    "holder": "human",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 53,
+    "by": "J. E. Hopcroft and L. R. Kerr (rank ceil(7n/2) for <2,2,n>), attained by Strassen's 1969 scheme",
+    "year": 1971
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 53.0
+    }
+   ],
+   "statement": "The best known rank of <2x2x15> is ceil(7n/2) = 53 (Hopcroft and Kerr, 1971), which AlphaEvolve's published decomposition (53, real half integers) matches. The bound is exact over the two-element field, but over other fields exact ranks are known only for n <= 3 (Bläser's survey), so optimality over this task's coefficient domain is not established.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 53.0,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-2-16",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,2,16",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 56,
+    "holder": "human",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 56,
+    "by": "J. E. Hopcroft and L. R. Kerr (rank ceil(7n/2) for <2,2,n>), attained by Strassen's 1969 scheme",
+    "year": 1971
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 56.0
+    }
+   ],
+   "statement": "The best known rank of <2x2x16> is ceil(7n/2) = 56 (Hopcroft and Kerr, 1971), which AlphaEvolve's published decomposition (56, real half integers) matches. The bound is exact over the two-element field, but over other fields exact ranks are known only for n <= 3 (Bläser's survey), so optimality over this task's coefficient domain is not established.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 56.0,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-2-4",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,2,4",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 14,
+    "holder": "human",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 14,
+    "by": "J. E. Hopcroft and L. R. Kerr (rank ceil(7n/2) for <2,2,n>), attained by Strassen's 1969 scheme",
+    "year": 1971
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 14.0
+    }
+   ],
+   "statement": "The best known rank of <2x2x4> is ceil(7n/2) = 14 (Hopcroft and Kerr, 1971), which AlphaEvolve's published decomposition (14, real half integers) matches. The bound is exact over the two-element field, but over other fields exact ranks are known only for n <= 3 (Bläser's survey), so optimality over this task's coefficient domain is not established.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 14.0,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-2-5",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,2,5",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 18,
+    "holder": "human",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 18,
+    "by": "J. E. Hopcroft and L. R. Kerr (rank ceil(7n/2) for <2,2,n>), attained by Strassen's 1969 scheme",
+    "year": 1971
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 18.0
+    }
+   ],
+   "statement": "The best known rank of <2x2x5> is ceil(7n/2) = 18 (Hopcroft and Kerr, 1971), which AlphaEvolve's published decomposition (18, real half integers) matches. The bound is exact over the two-element field, but over other fields exact ranks are known only for n <= 3 (Bläser's survey), so optimality over this task's coefficient domain is not established.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 18.0,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-2-6",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,2,6",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 21,
+    "holder": "human",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 21,
+    "by": "J. E. Hopcroft and L. R. Kerr (rank ceil(7n/2) for <2,2,n>), attained by Strassen's 1969 scheme",
+    "year": 1971
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 21.0
+    }
+   ],
+   "statement": "The best known rank of <2x2x6> is ceil(7n/2) = 21 (Hopcroft and Kerr, 1971), which AlphaEvolve's published decomposition (21, real half integers) matches. The bound is exact over the two-element field, but over other fields exact ranks are known only for n <= 3 (Bläser's survey), so optimality over this task's coefficient domain is not established.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 21.0,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-2-7",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,2,7",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 25,
+    "holder": "human",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 25,
+    "by": "J. E. Hopcroft and L. R. Kerr (rank ceil(7n/2) for <2,2,n>), attained by Strassen's 1969 scheme",
+    "year": 1971
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 25.0
+    }
+   ],
+   "statement": "The best known rank of <2x2x7> is ceil(7n/2) = 25 (Hopcroft and Kerr, 1971), which AlphaEvolve's published decomposition (25, real half integers) matches. The bound is exact over the two-element field, but over other fields exact ranks are known only for n <= 3 (Bläser's survey), so optimality over this task's coefficient domain is not established.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 25.0,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-2-8",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,2,8",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 28,
+    "holder": "human",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 28,
+    "by": "J. E. Hopcroft and L. R. Kerr (rank ceil(7n/2) for <2,2,n>), attained by Strassen's 1969 scheme",
+    "year": 1971
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 28.0
+    }
+   ],
+   "statement": "The best known rank of <2x2x8> is ceil(7n/2) = 28 (Hopcroft and Kerr, 1971), which AlphaEvolve's published decomposition (28, real half integers) matches. The bound is exact over the two-element field, but over other fields exact ranks are known only for n <= 3 (Bläser's survey), so optimality over this task's coefficient domain is not established.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 28.0,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-2-9",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,2,9",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 32,
+    "holder": "human",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 32,
+    "by": "J. E. Hopcroft and L. R. Kerr (rank ceil(7n/2) for <2,2,n>), attained by Strassen's 1969 scheme",
+    "year": 1971
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 32.0
+    }
+   ],
+   "statement": "The best known rank of <2x2x9> is ceil(7n/2) = 32 (Hopcroft and Kerr, 1971), which AlphaEvolve's published decomposition (32, real half integers) matches. The bound is exact over the two-element field, but over other fields exact ranks are known only for n <= 3 (Bläser's survey), so optimality over this task's coefficient domain is not established.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 32.0,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-3-10",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,3,10",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 50,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 50,
+    "by": "J. E. Hopcroft and L. R. Kerr",
+    "year": 1971
+   },
+   "approaches": [],
+   "statement": "The best known rank for <2x3x10> is 50: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 55.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-3-3",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,3,3",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 15,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 15,
+    "by": "J. E. Hopcroft and L. R. Kerr",
+    "year": 1971
+   },
+   "approaches": [],
+   "statement": "The best known rank for <2x3x3> is 15: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 17.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-3-4",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,3,4",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 20,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 20,
+    "by": "J. E. Hopcroft and L. R. Kerr",
+    "year": 1971
+   },
+   "approaches": [],
+   "statement": "The best known rank for <2x3x4> is 20: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 22.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-3-5",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,3,5",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 25,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 25,
+    "by": "J. E. Hopcroft and L. R. Kerr",
+    "year": 1971
+   },
+   "approaches": [],
+   "statement": "The best known rank for <2x3x5> is 25: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 28.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-3-6",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,3,6",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 30,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 30,
+    "by": "J. E. Hopcroft and L. R. Kerr",
+    "year": 1971
+   },
+   "approaches": [],
+   "statement": "The best known rank for <2x3x6> is 30: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 33.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-3-7",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,3,7",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 35,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 35,
+    "by": "J. E. Hopcroft and L. R. Kerr",
+    "year": 1971
+   },
+   "approaches": [],
+   "statement": "The best known rank for <2x3x7> is 35: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 39.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-3-8",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,3,8",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 40,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 40,
+    "by": "J. E. Hopcroft and L. R. Kerr",
+    "year": 1971
+   },
+   "approaches": [],
+   "statement": "The best known rank for <2x3x8> is 40: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 44.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-3-9",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,3,9",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 45,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 45,
+    "by": "J. E. Hopcroft and L. R. Kerr",
+    "year": 1971
+   },
+   "approaches": [],
+   "statement": "The best known rank for <2x3x9> is 45: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 50.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-4-4",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,4,4",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 26,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 26,
+    "by": "J. E. Hopcroft and L. R. Kerr",
+    "year": 1971
+   },
+   "approaches": [],
+   "statement": "The best known rank for <2x4x4> is 26: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 28.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-4-5",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,4,5",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 32,
+    "holder": "ai",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 33,
+    "by": "J. E. Hopcroft and L. R. Kerr (value); scheme from the Kauers-Moosbauer flip graph, 2022",
+    "year": 1971
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 32.0
+    }
+   ],
+   "statement": "The best known rank for <2x4x5> is 32: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 36.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-4-6",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,4,6",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 39,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 39,
+    "by": "J. E. Hopcroft and L. R. Kerr",
+    "year": 1971
+   },
+   "approaches": [],
+   "statement": "The best known rank for <2x4x6> is 39: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 42.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-4-7",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,4,7",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 45,
+    "holder": "ai",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 46,
+    "by": "J. E. Hopcroft and L. R. Kerr (ceil(13*7/2) = 46); listed by AlphaEvolve with reference Smirnov 2013",
+    "year": 1971
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 45.0
+    }
+   ],
+   "statement": "The best known rank for <2x4x7> is 45: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 50.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-4-8",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,4,8",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 51,
+    "holder": "ai",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 52,
+    "by": "J. E. Hopcroft and L. R. Kerr (ceil(13*8/2) = 52); listed by AlphaEvolve with reference Smirnov 2013",
+    "year": 1971
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 51.0
+    }
+   ],
+   "statement": "The best known rank for <2x4x8> is 51: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 56.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-5-5",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,5,5",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 40,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 40,
+    "by": "J. E. Hopcroft and L. R. Kerr",
+    "year": 1971
+   },
+   "approaches": [],
+   "statement": "The best known rank for <2x5x5> is 40: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 45.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-2-5-6",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 2,5,6",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 47,
+    "holder": "ai",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 48,
+    "by": "J. E. Hopcroft and L. R. Kerr",
+    "year": 1971
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 47.0
+    }
+   ],
+   "statement": "The best known rank for <2x5x6> is 47: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 54.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-3-3-3",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 3,3,3",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 23,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 23,
+    "by": "J. D. Laderman",
+    "year": 1976
+   },
+   "approaches": [],
+   "statement": "The best known rank for <3x3x3> is 23: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 26.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-3-3-4",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 3,3,4",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 29,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 29,
+    "by": "A. V. Smirnov",
+    "year": 2013
+   },
+   "approaches": [],
+   "statement": "The best known rank for <3x3x4> is 29: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 34.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-3-3-5",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 3,3,5",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 36,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 36,
+    "by": "A. V. Smirnov",
+    "year": 2013
+   },
+   "approaches": [],
+   "statement": "The best known rank for <3x3x5> is 36: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": null
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-3-3-6",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 3,3,6",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 40,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 40,
+    "by": "A. V. Smirnov",
+    "year": 2013
+   },
+   "approaches": [],
+   "statement": "The best known rank for <3x3x6> is 40: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": null
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-3-3-7",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 3,3,7",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 49,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 49,
+    "by": "A. V. Smirnov",
+    "year": 2013
+   },
+   "approaches": [],
+   "statement": "The best known rank for <3x3x7> is 49: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 60.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-3-3-8",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 3,3,8",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 55,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 55,
+    "by": "A. V. Smirnov",
+    "year": 2013
+   },
+   "approaches": [],
+   "statement": "The best known rank for <3x3x8> is 55: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 68.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-3-4-4",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 3,4,4",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 38,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 38,
+    "by": "A. V. Smirnov",
+    "year": 2013
+   },
+   "approaches": [],
+   "statement": "The best known rank for <3x4x4> is 38: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 44.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-3-4-5",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 3,4,5",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 47,
+    "holder": "ai",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 48,
+    "by": "best known rank before AlphaTensor (Fawzi et al. 2022, Fig. 3); the figure is an image, so the value and its source were not machine-checked here",
+    "year": 2013
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 47.0
+    }
+   ],
+   "statement": "The best known rank for <3x4x5> is 47: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 56.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-3-4-6",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 3,4,6",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 54,
+    "holder": "ai",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 56,
+    "by": "M. Kauers and J. Moosbauer (integer scheme; a fractional 56 was already in the catalogue)",
+    "year": 2023
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 54.0
+    }
+   ],
+   "statement": "The best known rank for <3x4x6> is 54: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 66.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-3-4-7",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 3,4,7",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 63,
+    "holder": "ai",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 66,
+    "by": "A. V. Smirnov (Several bilinear algorithms for <3,P,Q>)",
+    "year": 2021
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 63.0
+    }
+   ],
+   "statement": "The best known rank for <3x4x7> is 63: AlphaEvolve's published decomposition (gaussian half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 78.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-3-4-8",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 3,4,8",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 73,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 73,
+    "by": "M. Kauers and I. Wood (meta flip graph)",
+    "year": 2025
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 74.0
+    }
+   ],
+   "statement": "Sedoglavic's catalogue lists a <3x4x8> algorithm with 73 multiplications, below AlphaEvolve's published rank 74; the catalogue's coefficient rings can differ from this task's real half integers domain.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 88.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-3-5-5",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 3,5,5",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 58,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 58,
+    "by": "A. Sedoglavic and A. V. Smirnov",
+    "year": 2021
+   },
+   "approaches": [],
+   "statement": "The best known rank for <3x5x5> is 58: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 71.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-3-5-6",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 3,5,6",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 68,
+    "holder": "ai",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 70,
+    "by": "catalogue record before AlphaEvolve (fractional coefficients; listed with a star in Kauers and Moosbauer 2023)",
+    "year": 2023
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 68.0
+    }
+   ],
+   "statement": "The best known rank for <3x5x6> is 68: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 84.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-3-5-7",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 3,5,7",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 79,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 79,
+    "by": "M. Kauers and I. Wood (meta flip graph)",
+    "year": 2025
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 80.0
+    }
+   ],
+   "statement": "Sedoglavic's catalogue lists a <3x5x7> algorithm with 79 multiplications, below AlphaEvolve's published rank 80; the catalogue's coefficient rings can differ from this task's real half integers domain.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 98.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-4-4-4",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 4,4,4",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 48,
+    "holder": "ai",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 49,
+    "by": "V. Strassen (his 2x2 scheme applied recursively)",
+    "year": 1969
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 48.0
+    }
+   ],
+   "statement": "The best known rank for <4x4x4> is 48: AlphaEvolve's published decomposition (gaussian half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 49.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-4-4-5",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 4,4,5",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 61,
+    "holder": "ai",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 62,
+    "by": "M. Kauers and J. Moosbauer (flip graph from the standard algorithm, lifted to the integers)",
+    "year": 2022
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 61.0
+    }
+   ],
+   "statement": "The best known rank for <4x4x5> is 61: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 65.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-4-4-6",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 4,4,6",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 73,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 73,
+    "by": "A. V. Smirnov",
+    "year": 2023
+   },
+   "approaches": [],
+   "statement": "The best known rank for <4x4x6> is 73: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 77.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-4-4-7",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 4,4,7",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 85,
+    "holder": "ai",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 87,
+    "by": "composition of Smirnov's <3,4,4>:38 (2013) and Strassen's <4,4,4>:49",
+    "year": 2013
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 85.0
+    }
+   ],
+   "statement": "The best known rank for <4x4x7> is 85: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 91.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-4-4-8",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 4,4,8",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 96,
+    "holder": "ai",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 98,
+    "by": "V. Strassen (two copies of Strassen x Strassen)",
+    "year": 1969
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 96.0
+    }
+   ],
+   "statement": "The best known rank for <4x4x8> is 96: AlphaEvolve's published decomposition (gaussian half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 98.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-4-4-9",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 4,4,9",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 104,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 104,
+    "by": "A. V. Smirnov",
+    "year": 2022
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 108.0
+    }
+   ],
+   "statement": "Sedoglavic's catalogue lists a <4x4x9> algorithm with 104 multiplications, below AlphaEvolve's published rank 108; the catalogue's coefficient rings can differ from this task's real half integers domain.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 114.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-4-5-5",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 4,5,5",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 76,
+    "holder": "ai",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 80,
+    "by": "two copies of the Hopcroft-Kerr <2,5,5>:40 scheme (the 80 that AlphaTensor improved)",
+    "year": 1971
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 76.0
+    }
+   ],
+   "statement": "The best known rank for <4x5x5> is 76: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 85.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-4-5-6",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 4,5,6",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 90,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 90,
+    "by": "M. Kauers and I. Wood (flip-graph search from the Moosbauer-Poole schemes)",
+    "year": 2025
+   },
+   "approaches": [],
+   "statement": "The best known rank for <4x5x6> is 90: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 101.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-5-5-5",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 5,5,5",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 93,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 93,
+    "by": "J. Moosbauer and M. Poole (flip graphs with symmetry)",
+    "year": 2025
+   },
+   "approaches": [],
+   "statement": "The best known rank for <5x5x5> is 93: AlphaEvolve's published decomposition (real half integers) equals the best entry in Sedoglavic's catalogue.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 110.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-matrix-multiplication-6-6-6",
+   "problem": "matmul-tensor-rank",
+   "name": "Matrix multiplication 6,6,6",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 153,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 153,
+    "by": "J. Moosbauer and M. Poole (flip graphs with symmetry)",
+    "year": 2025
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 156.0
+    }
+   ],
+   "statement": "Sedoglavic's catalogue lists a <6x6x6> algorithm with 153 multiplications, below AlphaEvolve's published rank 156; the catalogue's coefficient rings can differ from this task's real half integers domain.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 189.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-maximum-to-minimum-distance-ratio",
+   "problem": "max-min-distance-ratio",
+   "name": "Maximum-to-minimum distance ratio",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 12.889246743,
+    "holder": "ai",
+    "by": "FICO Xpress solver"
+   },
+   "human": {
+    "value": 12.889246743,
+    "by": "T. Berthold et al. (FICO Xpress global optimization, models in fico-xpress/python-notebooks; human-designed solver, no LLM)",
+    "year": 2025
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 12.889266112
+    }
+   ],
+   "statement": "The FICO Xpress team (T. Berthold et al., blog post of 13 June 2025) reports 12.889246743 with a global solver, below AlphaEvolve's 12.889266112; their solution list could not be retrieved on 2026-10-11, so this value is reported, not reproduced here. Earlier human value 12.89 (Friedman's Packing Center).",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 12.889230419364536,
+    "status": "above",
+    "verified": "Ratio recomputed independently from the 16 returned points: (max/min distance)² = 12.889230419."
+   }
+  },
+  {
+   "id": "alphaevolve-maximum-to-minimum-distance-ratio-n-14-d-3",
+   "problem": "max-min-distance-ratio",
+   "name": "Maximum-to-minimum distance ratio n=14 d=3",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 4.165783989,
+    "holder": "ai",
+    "by": "FICO Xpress solver"
+   },
+   "human": {
+    "value": 4.165783989,
+    "by": "T. Berthold et al. (FICO Xpress global optimization, models in fico-xpress/python-notebooks; human-designed solver, no LLM)",
+    "year": 2025
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 4.165849767
+    }
+   ],
+   "statement": "The FICO Xpress team (T. Berthold et al., blog post of 13 June 2025) reports 4.165783989 with a global solver, below AlphaEvolve's 4.165849767; their solution list could not be retrieved on 2026-10-11, so this value is reported, not reproduced here. Earlier human value 4.168 (Friedman's Packing Center).",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 4.165783532513954,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-refined-uncertainty-inequality",
+   "problem": "sign-uncertainty-constant",
+   "name": "Refined uncertainty inequality",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 0.321591,
+    "holder": "ai",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 0.32831,
+    "by": "H. Cohn and F. Goncalves (An optimal uncertainty principle in twelve dimensions via modular forms)",
+    "year": 2019
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 0.321591
+    }
+   ],
+   "statement": "The best published construction gives 0.321591 (AlphaEvolve, Laguerre double roots with k = 12); a better bound 0.3102 has been announced by Cohn, de Laat and Gonçalves but is unpublished; the lower bound is 0.2025. The twelve-root value is AlphaEvolve's; the human bound 0.32831 (Cohn and Goncalves 2019) belongs to a different construction that the twelve-root contract cannot express.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 0.4774648591659628,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-second-autocorrelation-inequality",
+   "problem": "second-autocorrelation-inequality",
+   "name": "Second autocorrelation inequality",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 0.961,
+    "holder": "ai",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 0.94136,
+    "by": "A. Jaech and A. Joseph (gradient search in JAX, code in the paper; no AI system described), August 2025, before AlphaEvolve's 0.961 (November 2025)",
+    "year": 2025
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 0.8962
+    }
+   ],
+   "statement": "Georgiev et al. report the lower bound 0.961 (AlphaEvolve with gradient methods, 50,000-step function), after Boyer and Li's 0.901564 and AlphaEvolve's first 0.8962; the trivial upper bound is 1.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 0.879878789549726,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-signed-autocorrelation-maximum-absolute-value-variant",
+   "problem": "third-autocorrelation-maximum-absolute",
+   "name": "Signed autocorrelation maximum absolute-value variant",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 1.4688,
+    "holder": "ai",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 1.4993,
+    "by": "attributed by Georgiev et al. to Matolcsi and Vinuesa",
+    "year": null
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 1.4688
+    }
+   ],
+   "statement": "For max |f*f| (variant (a) of Problem 6.4 in Georgiev et al.) the best reported bound is 1.4688 (AlphaEvolve), improving 1.4993.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 1.4706259998612956,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-sums-and-differences-of-finite-sets",
+   "problem": "sums-and-differences-of-finite-sets",
+   "name": "Sums and differences of finite sets",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 1.19102809,
+    "holder": "mixed",
+    "by": "People with AI"
+   },
+   "human": {
+    "value": 1.17305,
+    "by": "R. Gerbicz (explicit set with more than 10^43546 elements; human construction, May 2025)",
+    "year": 2025
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 1.1479
+    }
+   ],
+   "statement": "The best verified lower bound on the Gyarmati-Hennecart-Ruzsa sum-difference constant is 1.19102809 (1.19519192 with minimal verification), after AlphaEvolve's 1.1479/1.1584 and later improvements 1.173050 (Gerbicz) and 1.173077 (Zheng); the upper bound is 4/3.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 1.1253651840034422,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-third-autocorrelation-inequality",
+   "problem": "alphaevolve-third-autocorrelation-inequality",
+   "name": "Third autocorrelation inequality",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 1.4557,
+    "holder": "ai",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 1.4581,
+    "by": "M. Matolcsi and C. Vinuesa (150-step signed function; also in Vinuesa's thesis)",
+    "year": 2009
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 1.4557
+    }
+   ],
+   "statement": "For |max f*f| (variant (b) of Problem 6.4 in Georgiev et al.) the best reported bound is 1.4557 (AlphaEvolve), improving 1.45810.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 1.9965277777777777,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-uncertainty-inequality",
+   "problem": "sign-uncertainty-constant",
+   "name": "Uncertainty inequality",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 0.3521,
+    "holder": "ai",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 0.3523,
+    "by": "F. Goncalves, D. Oliveira e Silva and S. Steinerberger",
+    "year": 2017
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 0.3521
+    }
+   ],
+   "statement": "Within this task's contract (three Hermite coefficients) the best known value is AlphaEvolve's 0.3521; the best human value is 0.3523 (Goncalves, Oliveira e Silva and Steinerberger 2017), which the seed reproduces. The 0.321591 of the Laguerre construction with twelve double roots, the best published constant overall, is outside this contract.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 0.35229555721366856,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-unit-regular-hexagons-inside-a-regular-hexagon",
+   "problem": "hexagon-packing",
+   "name": "Unit regular hexagons inside a regular hexagon",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 3.9245,
+    "holder": "mixed",
+    "by": "Johann Schellhorn"
+   },
+   "human": {
+    "value": 3.924508994600007,
+    "by": "T. Berthold, D. Kamp, G. Mexi, S. Pokutta, I. Polik (global optimization of regular-polygon packings; independent of the AlphaEvolve and Schellhorn constructions)",
+    "year": 2026
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 3.9301
+    }
+   ],
+   "statement": "Friedman's table lists s = 2 + 10/(3 sqrt 3) = 3.92450 for 11 unit hexagons (Johann Schellhorn, July 2025), refining AlphaEvolve's 3.9301.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 4.000000000000031,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "alphaevolve-unit-regular-hexagons-inside-a-regular-hexagon-n-12",
+   "problem": "hexagon-packing",
+   "name": "Unit regular hexagons inside a regular hexagon n=12",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 3.94164,
+    "holder": "ai",
+    "by": "AlphaEvolve"
+   },
+   "human": {
+    "value": 3.941642067536949,
+    "by": "T. Berthold, D. Kamp, G. Mexi, S. Pokutta, I. Polik (global optimization of regular-polygon packings; independent of the AlphaEvolve and Schellhorn constructions)",
+    "year": 2026
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": 3.94164
+    }
+   ],
+   "statement": "Friedman's table lists s = 3.94164 for 12 unit hexagons (AlphaEvolve, May 2025).",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 3.943162943830534,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "funsearch-re-implementation-cap-set",
+   "problem": "funsearch-re-implementation-cap-set",
+   "name": "Cap set",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 512,
+    "holder": "ai",
+    "by": "FunSearch"
+   },
+   "human": {
+    "value": 496,
+    "by": "Y. Edel (generalised product caps; value shown in FunSearch's Fig. 4a)",
+    "year": 2004
+   },
+   "approaches": [
+    {
+     "name": "FunSearch",
+     "value": 512.0
+    }
+   ],
+   "statement": "The largest known cap set in F_3^8 has 512 elements (found by FunSearch); Table 1 of Ellenberg et al. records it as the best known score.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 355.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "funsearch-re-implementation-narrow-admissible-tuple",
+   "problem": "funsearch-re-implementation-narrow-admissible-tuple",
+   "name": "Narrow admissible tuple",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 672,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 672,
+    "by": "T. Engelsma (Polymath8 narrow admissible tuples database)",
+    "year": 2013
+   },
+   "approaches": [],
+   "statement": "The best known admissible tuple inside [0, 5000] has 672 elements (Table 2 of Ellenberg et al., from the Polymath8 narrow-tuple database).",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 661.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "magellan-xla-auto-sharding-iopddl",
+   "problem": "magellan-xla-auto-sharding-iopddl",
+   "name": "XLA auto-sharding IOPDDL",
+   "area": "systems_and_hardware",
+   "direction": "maximize",
+   "record": {
+    "value": 1.0,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 1.0,
+    "by": "ASPLOS/EuroSys 2025 IOPDDL contest teams (team02 on A; team01 on G, M, S and Y)",
+    "year": 2025
+   },
+   "approaches": [],
+   "statement": "1.0 corresponds to the lowest cost submitted by any team of the ASPLOS/EuroSys 2025 IOPDDL contest on each of the five benchmarks (A by team02; G by team01 and team02; M, S and Y by team01), the reference of the task's points. The best single team (team01) scores 0.999366 on them. The costs are not proven optimal.",
+   "arena": null
+  },
+  {
+   "id": "science-biology-hp-lattice-folding-2d",
+   "problem": "hp-lattice-protein-folding",
+   "name": "Biology: HP lattice protein folding on the square lattice",
+   "area": "biology",
+   "direction": "maximize",
+   "record": {
+    "value": 1.0,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 1.0,
+    "by": "Zhang, Kou and Liu (fragment-regrowth Monte Carlo, 2007) and Wuest and Landau (Wang-Landau sampling, 2012), human-designed Monte Carlo searches",
+    "year": 2012
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 0.9361967134132844,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-biology-hp-lattice-folding-3d",
+   "problem": "hp-lattice-protein-folding",
+   "name": "Biology: HP lattice protein folding on the cubic lattice",
+   "area": "biology",
+   "direction": "maximize",
+   "record": {
+    "value": 1.0,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 1.0,
+    "by": "Yue et al. (CHCC, 1995) for the 48-mers; Zhang, Kou and Liu (2007) and Wuest and Landau (2012, -58 for the 103-mer) for the longer chains",
+    "year": 2012
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 0.8870933470969912,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-chemistry-lennard-jones-38",
+   "problem": "lennard-jones-cluster-minima",
+   "name": "Lennard-Jones cluster global minimum, 38 atoms",
+   "area": "chemistry",
+   "direction": "minimize",
+   "record": {
+    "value": -173.928427,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": -173.928427,
+    "by": "Wales and Doye (basin-hopping); the fcc truncated octahedron is the putative global minimum",
+    "year": 1997
+   },
+   "approaches": [],
+   "statement": "Putative global minimum of the 38-atom Lennard-Jones cluster: the fcc truncated octahedron at -173.928427 in reduced units (Wales and Doye 1997; Cambridge Cluster Database). Not proven optimal. The fcc truncated octahedron rebuilt from this description and scored by the task's evaluator gives -173.9284266.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": -173.92842659062785,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-chemistry-lennard-jones-55",
+   "problem": "lennard-jones-cluster-minima",
+   "name": "Lennard-Jones cluster global minimum, 55 atoms",
+   "area": "chemistry",
+   "direction": "minimize",
+   "record": {
+    "value": -279.24847,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": -279.24847,
+    "by": "Wales and Doye (basin-hopping); the two-shell Mackay icosahedron is the putative global minimum",
+    "year": 1997
+   },
+   "approaches": [],
+   "statement": "Putative global minimum of the 55-atom Lennard-Jones cluster: the two-shell Mackay icosahedron at -279.248470 in reduced units (Wales and Doye 1997; Cambridge Cluster Database). Not proven optimal. The two-shell Mackay icosahedron rebuilt from this description and scored by the task's evaluator gives -279.2484705.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": -279.24847046302125,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-chemistry-morse-cluster-minima",
+   "problem": "science-chemistry-morse-cluster-minima",
+   "name": "Morse cluster global minima across the range of the potential",
+   "area": "chemistry",
+   "direction": "minimize",
+   "record": {
+    "value": 0.0,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 0.0,
+    "by": "Doye and Wales (1997) (basin-hopping and related computer searches)",
+    "year": 1997
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 0.656722519333521,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-distinct-subset-sums-12",
+   "problem": "science-distinct-subset-sums-12",
+   "name": "Distinct subset sums with a small largest element",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 1157,
+    "holder": "unknown",
+    "by": "People with AI"
+   },
+   "human": {
+    "value": 1164,
+    "by": "J. H. Conway and R. K. Guy (Conway-Guy sequence; OEIS A005318)",
+    "year": 1968
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 1793.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-five-uniform-hypergraphs-without-property-b",
+   "problem": "science-five-uniform-hypergraphs-without-property-b",
+   "name": "Few edges in 5-uniform hypergraphs without Property B (m(5))",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 51,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 51,
+    "by": "H. L. Abbott and D. Hanson (construction with a Fano-plane core, 51 edges on 17 vertices)",
+    "year": 1969
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 66.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-frontier-combinatorics-cage-3-16",
+   "problem": "small-regular-graphs-of-given-girth",
+   "name": "Small 3-regular graph of girth 16 (cage problem n(3,16))",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 936,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 936,
+    "by": "G. Exoo, J. Goedgebeur, J. Jooken, L. Stubbe, T. Van den Eede",
+    "year": 2026
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 1270.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-frontier-combinatorics-cage-4-10",
+   "problem": "small-regular-graphs-of-given-girth",
+   "name": "Small 4-regular graph of girth 10 (cage problem n(4,10))",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 320,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 320,
+    "by": "G. Exoo, J. Goedgebeur, J. Jooken, L. Stubbe, T. Van den Eede",
+    "year": 2026
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": null
+  },
+  {
+   "id": "science-frontier-combinatorics-cage-5-9",
+   "problem": "small-regular-graphs-of-given-girth",
+   "name": "Small 5-regular graph of girth 9 (cage problem n(5,9))",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 1116,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 1116,
+    "by": "G. Exoo, J. Goedgebeur, J. Jooken, L. Stubbe, T. Van den Eede",
+    "year": 2026
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": null
+  },
+  {
+   "id": "science-frontier-combinatorics-covering-design-19-7-4",
+   "problem": "covering-designs",
+   "name": "Covering design C(19,7,4)",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 151,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 151,
+    "by": "Marco Meoli",
+    "year": 2016
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 185.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-frontier-combinatorics-covering-design-19-8-5",
+   "problem": "covering-designs",
+   "name": "Covering design C(19,8,5)",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 335,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 335,
+    "by": "Marco Meoli",
+    "year": 2015
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 418.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-frontier-combinatorics-covering-design-24-7-3",
+   "problem": "covering-designs",
+   "name": "Covering design C(24,7,3)",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 76,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 76,
+    "by": "Jan de Heer and Steve Muir",
+    "year": 2010
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 95.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-frontier-combinatorics-difference-triangle-set-4-7",
+   "problem": "difference-triangle-sets",
+   "name": "Difference triangle set (4,7)",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 134,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 134,
+    "by": "M. Shehadeh, W. Kingsford, F. R. Kschischang",
+    "year": 2025
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 157.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-frontier-combinatorics-difference-triangle-set-7-5",
+   "problem": "difference-triangle-sets",
+   "name": "Difference triangle set (7,5)",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 112,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 112,
+    "by": "M. Shehadeh, W. Kingsford, F. R. Kschischang",
+    "year": 2025
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 126.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-frontier-combinatorics-football-pool-6",
+   "problem": "football-pool-covering-codes",
+   "name": "Football pool problem for 6 matches: ternary covering code K_3(6,1)",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 73,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 73,
+    "by": "P. J. M. van Laarhoven, E. H. L. Aarts, J. H. van Lint, L. T. Wille",
+    "year": 1989
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 75.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-frontier-combinatorics-football-pool-7",
+   "problem": "football-pool-covering-codes",
+   "name": "Football pool problem for 7 matches: ternary covering code K_3(7,1)",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 186,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 186,
+    "by": "P. J. M. van Laarhoven, E. H. L. Aarts, J. H. van Lint, L. T. Wille",
+    "year": 1989
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 215.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-frontier-combinatorics-football-pool-8",
+   "problem": "football-pool-covering-codes",
+   "name": "Football pool problem for 8 matches: ternary covering code K_3(8,1)",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 486,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 486,
+    "by": "P. J. M. van Laarhoven, E. H. L. Aarts, J. H. van Lint, L. T. Wille",
+    "year": 1989
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 601.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-frontier-combinatorics-qap-tai256c",
+   "problem": "qaplib-open-instances",
+   "name": "Quadratic assignment: QAPLIB tai256c",
+   "area": "optimization",
+   "direction": "minimize",
+   "record": {
+    "value": 44759294,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 44759294,
+    "by": "T. Stuetzle (ant system, QAPLIB code ANT)",
+    "year": 1997
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 44789546.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-frontier-combinatorics-qap-tho150",
+   "problem": "qaplib-open-instances",
+   "name": "Quadratic assignment: QAPLIB tho150",
+   "area": "optimization",
+   "direction": "minimize",
+   "record": {
+    "value": 8133398,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 8133398,
+    "by": "A. Misevicius (modified simulated annealing, QAPLIB code SIM-3)",
+    "year": 2003
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 8142950.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-frontier-combinatorics-qap-wil100",
+   "problem": "qaplib-open-instances",
+   "name": "Quadratic assignment: QAPLIB wil100",
+   "area": "optimization",
+   "direction": "minimize",
+   "record": {
+    "value": 273038,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 273038,
+    "by": "C. Fleurent and J. A. Ferland (genetic hybrid, QAPLIB code GEN)",
+    "year": 1994
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 273074.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-frontier-combinatorics-superpermutation-7",
+   "problem": "science-frontier-combinatorics-superpermutation-7",
+   "name": "Shortest superpermutation on seven symbols",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 5905,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 5905,
+    "by": "A. Teodorescu (search with G. Egan's PermutationChains.c)",
+    "year": 2026
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": null
+  },
+  {
+   "id": "science-frontier-physics-circles-in-circle-300",
+   "problem": "equal-circles-in-a-circle",
+   "name": "Three hundred equal circles in a circle",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 0.053154299146851186,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 0.053154299146851186,
+    "by": "X. Lai, J.-K. Hao, D. Yue, Z. Lü, Z.-H. Fu",
+    "year": 2021
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 0.0530659905844745,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-frontier-physics-circles-in-circle-50",
+   "problem": "equal-circles-in-a-circle",
+   "name": "Fifty equal circles in a circle",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 0.12582548953040418,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 0.12582548953040418,
+    "by": "R. L. Graham, B. D. Lubachevsky, K. J. Nurmela, P. R. J. Östergård",
+    "year": 1998
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 0.12582475854167655,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-frontier-physics-circles-in-square-200",
+   "problem": "equal-circles-in-a-square",
+   "name": "Two hundred equal circles in a square",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 0.036612798904,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 0.036612798904,
+    "by": "W. Huang, T. Ye, D. W. Cantrell",
+    "year": 2010
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 0.036486233033390374,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-frontier-physics-circles-in-square-50",
+   "problem": "equal-circles-in-a-square",
+   "name": "Fifty equal circles in a square",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 0.071377103865,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 0.071377103865,
+    "by": "D. W. Boll, J. Donovan, R. L. Graham, B. D. Lubachevsky",
+    "year": 2000
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 0.07134990362164462,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-frontier-physics-log-energy-100",
+   "problem": "log-energy-points-on-the-sphere",
+   "name": "Minimal logarithmic energy of 100 points on the sphere",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": -1083.377140539012,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": -1083.377140539012,
+    "by": "E. A. Rakhmanov, E. B. Saff, Y. M. Zhou (1995) or M. Calef (2009), as tabulated by R. Nerattini, J. S. Brauchart, M. K.-H. Kiessling (2014)",
+    "year": 1995
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": -1083.3771405387208,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-frontier-physics-log-energy-150",
+   "problem": "log-energy-points-on-the-sphere",
+   "name": "Minimal logarithmic energy of 150 points on the sphere",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": -2364.6322425919598,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": -2364.6322425919598,
+    "by": "E. A. Rakhmanov, E. B. Saff, Y. M. Zhou (1995) or M. Calef (2009), as tabulated by R. Nerattini, J. S. Brauchart, M. K.-H. Kiessling (2014)",
+    "year": 1995
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": -2364.6322425918706,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-frontier-physics-sphere-covering-130",
+   "problem": "sphere-covering-by-equal-caps",
+   "name": "Covering the sphere with 130 equal caps",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 11.3165625,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 11.3165625,
+    "by": "R. H. Hardin, N. J. A. Sloane, W. D. Smith",
+    "year": 1994
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 11.352325921986441,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-frontier-physics-sphere-covering-50",
+   "problem": "sphere-covering-by-equal-caps",
+   "name": "Covering the sphere with 50 equal caps",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 18.3000226,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 18.3000226,
+    "by": "R. H. Hardin, N. J. A. Sloane, W. D. Smith",
+    "year": 1994
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 18.30262793367203,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-frontier-physics-spheres-in-cube-100",
+   "problem": "equal-spheres-in-a-cube",
+   "name": "One hundred equal spheres in a cube",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 0.11138234751247975,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 0.11138234751247975,
+    "by": "E. Specht (program scu)",
+    "year": 2012
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 0.11138231970796486,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-frontier-physics-spheres-in-cube-50",
+   "problem": "equal-spheres-in-a-cube",
+   "name": "Fifty equal spheres in a cube",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 0.13595451264166358,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 0.13595451264166358,
+    "by": "H. Pfoertner",
+    "year": 2005
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 0.1359442555886876,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-graphs-without-large-regular-induced-subgraphs",
+   "problem": "science-graphs-without-large-regular-induced-subgraphs",
+   "name": "Large graphs with no regular induced subgraph on six or more vertices",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 20,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 20,
+    "by": "P. W. Dyson and B. D. McKay (computer search)",
+    "year": 2026
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 17.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-hexagon-free-extremal-40",
+   "problem": "cycle-free-extremal-graphs",
+   "name": "Hexagon-free graphs on 40 vertices with many edges",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 105,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 105,
+    "by": "N. Afzaly and B. D. McKay (computer search)",
+    "year": null
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 105.0,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-hypercube-q7-four-cycle-free",
+   "problem": "science-hypercube-q7-four-cycle-free",
+   "name": "Four-cycle-free edge sets of the 7-dimensional hypercube",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 304,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 304,
+    "by": "M. Minamoto (ILP and simulated annealing; value implicit in the fully frustrated hypercube ground states of Derrida, Pomeau, Toulouse and Vannimenus 1979)",
+    "year": 2026
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 304.0,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-hypergraph-ramsey-four-five",
+   "problem": "science-hypergraph-ramsey-four-five",
+   "name": "Two-colourings of triples without red K4^(3) or blue K5^(3) (hypergraph Ramsey R(4,5;3))",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 34,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 34,
+    "by": "J. Dybizbański",
+    "year": 2018
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 27.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-integral-point-sets-general-position",
+   "problem": "science-integral-point-sets-general-position",
+   "name": "Integral point sets in general position (no three collinear, no four concyclic)",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 7,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 7,
+    "by": "T. Kreisel and S. Kurz (exhaustive computer search)",
+    "year": 2008
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": null
+  },
+  {
+   "id": "science-materials-dzugutov-cluster-minima",
+   "problem": "science-materials-dzugutov-cluster-minima",
+   "name": "Dzugutov cluster global minima (polytetrahedral model metal)",
+   "area": "materials_science",
+   "direction": "minimize",
+   "record": {
+    "value": 0.0,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 0.0,
+    "by": "Doye, Wales and Simdyankin (2001) (basin-hopping and related computer searches)",
+    "year": 2001
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 4.361696878659674,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-materials-matbench-exfoliation-energy",
+   "problem": "matbench-structure-regression",
+   "name": "Matbench: exfoliation energy of layered materials",
+   "area": "materials_science",
+   "direction": "minimize",
+   "record": {
+    "value": 33.1918,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 33.1918,
+    "by": "MODNet (v0.1.12) (P.-P. De Breuck, M. Evans)",
+    "year": 2022
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": null
+  },
+  {
+   "id": "science-materials-matbench-experimental-band-gap",
+   "problem": "matbench-composition-regression",
+   "name": "Matbench: experimental band gap from composition",
+   "area": "materials_science",
+   "direction": "minimize",
+   "record": {
+    "value": 0.2865,
+    "holder": "ai",
+    "by": "Matbench leaderboard"
+   },
+   "human": {
+    "value": 0.331,
+    "by": "Ax/SAASBO CrabNet v1.2.7 (S. G. Baird, M. Liu, T. D. Sparks)",
+    "year": 2022
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": null
+  },
+  {
+   "id": "science-materials-matbench-metal-classification",
+   "problem": "science-materials-matbench-metal-classification",
+   "name": "Matbench: metal or non-metal from composition",
+   "area": "materials_science",
+   "direction": "maximize",
+   "record": {
+    "value": 0.9598,
+    "holder": "ai",
+    "by": "Matbench leaderboard"
+   },
+   "human": {
+    "value": 0.9209,
+    "by": "AMMExpress v2020 (A. Dunn)",
+    "year": 2021
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": null
+  },
+  {
+   "id": "science-materials-matbench-perovskite-formation-energy",
+   "problem": "matbench-structure-regression",
+   "name": "Matbench: formation energy of cubic perovskites",
+   "area": "materials_science",
+   "direction": "minimize",
+   "record": {
+    "value": 0.0269,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 0.0269,
+    "by": "coGN (R. Ruff, P. Reiser, J. Stuehmer, P. Friederich)",
+    "year": 2023
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": null
+  },
+  {
+   "id": "science-materials-matbench-phonon-peak",
+   "problem": "matbench-structure-regression",
+   "name": "Matbench: highest phonon DOS peak frequency",
+   "area": "materials_science",
+   "direction": "minimize",
+   "record": {
+    "value": 28.7606,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 28.7606,
+    "by": "MegNet (kgcnn v2.1.0) (P. Reiser, R. Ruff, P. Friederich; original MEGNet by C. Chen et al.)",
+    "year": 2022
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": null
+  },
+  {
+   "id": "science-materials-matbench-refractive-index",
+   "problem": "matbench-structure-regression",
+   "name": "Matbench: refractive index of inorganic crystals",
+   "area": "materials_science",
+   "direction": "minimize",
+   "record": {
+    "value": 0.2711,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 0.2711,
+    "by": "MODNet (v0.1.12) (P.-P. De Breuck, M. Evans)",
+    "year": 2022
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": null
+  },
+  {
+   "id": "science-materials-matbench-shear-modulus",
+   "problem": "matbench-structure-regression",
+   "name": "Matbench: shear modulus of inorganic crystals",
+   "area": "materials_science",
+   "direction": "minimize",
+   "record": {
+    "value": 0.067,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 0.067,
+    "by": "coNGN (R. Ruff, P. Reiser, J. Stuehmer, P. Friederich)",
+    "year": 2023
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": null
+  },
+  {
+   "id": "science-materials-matbench-steel-yield-strength",
+   "problem": "matbench-composition-regression",
+   "name": "Matbench: steel yield strength from composition",
+   "area": "materials_science",
+   "direction": "minimize",
+   "record": {
+    "value": 79.9468,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 79.9468,
+    "by": "TPOT-Mat (D. Molloy)",
+    "year": 2024
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": null
+  },
+  {
+   "id": "science-materials-sutton-chen-cluster-minima",
+   "problem": "science-materials-sutton-chen-cluster-minima",
+   "name": "Sutton-Chen transition-metal cluster global minima",
+   "area": "materials_science",
+   "direction": "minimize",
+   "record": {
+    "value": 0.0,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 0.0,
+    "by": "Doye and Wales (1998) (basin-hopping and related computer searches)",
+    "year": 1998
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 0.08922415466780598,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-mutually-orthogonal-latin-squares",
+   "problem": "science-mutually-orthogonal-latin-squares",
+   "name": "Mutually orthogonal Latin squares of order ten",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 2,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 2,
+    "by": "E. T. Parker",
+    "year": 1959
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": null
+  },
+  {
+   "id": "science-ramsey-five-colour-quadrilateral",
+   "problem": "multicolour-cycle-ramsey",
+   "name": "Five-colourings of complete graphs without monochromatic four-cycles (R_5(K2,2))",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 26,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 26,
+    "by": "F. Lazebnik and A. J. Woldar",
+    "year": 2000
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 23.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-ramsey-four-clique-versus-independent-six",
+   "problem": "classical-ramsey-lower-bounds",
+   "name": "K4-free graphs without independent 6-sets (Ramsey number R(4,6))",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 35,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 35,
+    "by": "G. Exoo (35-vertex graph, R(4,6) > 35)",
+    "year": 2012
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 33.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-ramsey-four-colour-hexagon",
+   "problem": "multicolour-cycle-ramsey",
+   "name": "Four-colourings of complete graphs without monochromatic hexagons (R_4(C6))",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 17,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 17,
+    "by": "Sun, Yang, Jiang, Lin and Shi",
+    "year": 2007
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 15.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-ramsey-four-colour-triangle",
+   "problem": "classical-ramsey-lower-bounds",
+   "name": "Four-colourings of complete graphs without monochromatic triangles (R(3,3,3,3))",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 50,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 50,
+    "by": "F. R. K. Chung",
+    "year": 1973
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 39.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-ramsey-four-cycle-versus-independent-eleven",
+   "problem": "cycle-complete-ramsey",
+   "name": "Four-cycle-free graphs without independent 11-sets (Ramsey number R(C4,K11))",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 39,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 39,
+    "by": "S. Van Overberghe (circulant graph, 2020 thesis)",
+    "year": 2020
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 36.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-ramsey-four-cycle-versus-star-39",
+   "problem": "science-ramsey-four-cycle-versus-star-39",
+   "name": "Four-cycle-free graphs of large minimum degree (Ramsey number R(C4,K1,39))",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 45,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 45,
+    "by": "Y. Wu, Y. Sun and S. P. Radziszowski",
+    "year": 2015
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 45.0,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-ramsey-octahedron",
+   "problem": "science-ramsey-octahedron",
+   "name": "Two-colourings without a monochromatic octahedron K2,2,2 (R(K2,2,2))",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 29,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 29,
+    "by": "H. Harborth and M. Krause (distance colourings)",
+    "year": null
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 29.0,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-ramsey-pentagon-versus-independent-nine",
+   "problem": "cycle-complete-ramsey",
+   "name": "Pentagon-free graphs without independent 9-sets (Ramsey number R(C5,K9))",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 32,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 32,
+    "by": "8 disjoint copies of K4 (standard construction listed in the survey)",
+    "year": null
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 32.0,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-ramsey-triangle-versus-independent-ten",
+   "problem": "classical-ramsey-lower-bounds",
+   "name": "Triangle-free graphs without independent 10-sets (Ramsey number R(3,10))",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 39,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 39,
+    "by": "G. Exoo (39-vertex triangle-free graph, R(3,10) > 39)",
+    "year": 1989
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 38.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-software-cit-gcc-2way",
+   "problem": "combinatorial-interaction-covering-arrays",
+   "name": "Software engineering: pairwise covering array for the GCC optimiser model",
+   "area": "software_engineering",
+   "direction": "minimize",
+   "record": {
+    "value": 16,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 16,
+    "by": "FastCA (Lin et al., ESEC/FSE 2019) and TCA (Lin et al., ASE 2015)",
+    "year": 2019
+   },
+   "approaches": [],
+   "statement": "Smallest published pairwise covering array for this GCC model: 16 rows, reached by FastCA (Lin et al. 2019) and by TCA (1000 s runs, FastCA repository Table 6); HHSA reports 18 and CASA 19. The counting lower bound is 9.",
+   "arena": null
+  },
+  {
+   "id": "science-software-cit-healthcare4-2way",
+   "problem": "combinatorial-interaction-covering-arrays",
+   "name": "Software engineering: pairwise covering array for an industrial healthcare model",
+   "area": "software_engineering",
+   "direction": "minimize",
+   "record": {
+    "value": 46,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 46,
+    "by": "HHSA (Jia et al. 2015), CASA, TCA (Lin et al. 2015) and FastCA (Lin et al. 2019), all 46",
+    "year": 2015
+   },
+   "approaches": [],
+   "statement": "All published tools reach 46 rows for pairwise Healthcare4: HHSA and CASA (5-hour runs, FastCA repository supplementary table) and FastCA and TCA (1000 s runs, Table 6). The counting lower bound is 42.",
+   "arena": null
+  },
+  {
+   "id": "science-software-cit-spins-3way",
+   "problem": "combinatorial-interaction-covering-arrays",
+   "name": "Software engineering: 3-way covering array for the SPIN simulator model",
+   "area": "software_engineering",
+   "direction": "minimize",
+   "record": {
+    "value": 80,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 80,
+    "by": "FastCA (Lin et al. 2019), TCA (Lin et al. 2015) and HHSA (Jia et al. 2015, 1000-s runs)",
+    "year": 2015
+   },
+   "approaches": [],
+   "statement": "Smallest published 3-way covering array for SPIN-S: 80 rows, reached by FastCA, TCA and HHSA (1000 s runs, FastCA repository Table 7; HHSA's 5-hour runs report 81); CASA reports 94. The counting lower bound is 64.",
+   "arena": null
+  },
+  {
+   "id": "science-software-cit-spinv-2way",
+   "problem": "combinatorial-interaction-covering-arrays",
+   "name": "Software engineering: pairwise covering array for the SPIN verifier model",
+   "area": "software_engineering",
+   "direction": "minimize",
+   "record": {
+    "value": 31,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 31,
+    "by": "HHSA (Jia et al. 2015)",
+    "year": 2015
+   },
+   "approaches": [],
+   "statement": "HHSA reports a 31-row pairwise covering array for this SPIN-V model (FastCA repository Table 6, 1000 s, and the 5-hour supplementary table). FastCA's 31 and TCA's 32 were obtained on CASA's weaker SPIN-V model and are not comparable. The counting lower bound is 16.",
+   "arena": null
+  },
+  {
+   "id": "science-software-coalescing-large",
+   "problem": "register-coalescing",
+   "name": "Software engineering: optimal register coalescing on the 22 largest challenge graphs",
+   "area": "systems_and_hardware",
+   "direction": "minimize",
+   "record": {
+    "value": 0.01047752171243062,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 0.01047752171243062,
+    "by": "Grund and Hack (cutting-plane integer linear programming)",
+    "year": 2007
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": null
+  },
+  {
+   "id": "science-tcs-binary-code-17-6",
+   "problem": "binary-codes-distance-six",
+   "name": "Binary error-correcting codes of length 17 and distance 6",
+   "area": "theoretical_computer_science",
+   "direction": "maximize",
+   "record": {
+    "value": 258,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 258,
+    "by": "M. Milshtein (nonlinear code)",
+    "year": 2019
+   },
+   "approaches": [],
+   "statement": "A_2(17,6) lies in [258, 340]: the 258-word nonlinear code is Milshtein's (2019) and the upper bound comes from semidefinite programming; the task's stored reference 256 is the shortened quadratic-residue code, not the record.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 256.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-tcs-binary-code-18-6",
+   "problem": "binary-codes-distance-six",
+   "name": "Binary error-correcting codes of length 18 and distance 6",
+   "area": "theoretical_computer_science",
+   "direction": "maximize",
+   "record": {
+    "value": 512,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 512,
+    "by": "extended binary quadratic-residue code [18,9,6] (Prange)",
+    "year": 1957
+   },
+   "approaches": [],
+   "statement": "A_2(18,6) lies in [512, 673] (Brouwer's table; the upper bound is from semidefinite programming).",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 512.0,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-tcs-cerny-reset-threshold-12",
+   "problem": "science-tcs-cerny-reset-threshold-12",
+   "name": "Černý problem: 12-state binary automata with long reset thresholds",
+   "area": "theoretical_computer_science",
+   "direction": "maximize",
+   "record": {
+    "value": 121,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 121,
+    "by": "J. Černý (automaton C_12: a cyclic letter and a letter merging one pair of states)",
+    "year": 1964
+   },
+   "approaches": [],
+   "statement": "The Černý automaton with 12 states has reset threshold (12-1)^2 = 121; the Černý conjecture asserts that no synchronizing 12-state automaton needs more. Exhaustive searches have confirmed the conjecture for small automata.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 121.0,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-tcs-ramsey-5-5",
+   "problem": "classical-ramsey-lower-bounds",
+   "name": "Ramsey graphs for R(5,5): large graphs with no K5 and no independent 5-set",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 42,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 42,
+    "by": "G. Exoo (42-vertex graph, R(5,5) > 42)",
+    "year": 1989
+   },
+   "approaches": [],
+   "statement": "The largest known graph with no 5-clique and no independent 5-set has 42 vertices (Exoo), so 43 <= R(5,5) <= 46 (upper bound by Angeltveit and McKay 2024).",
+   "arena": null
+  },
+  {
+   "id": "science-tcs-snake-in-the-box-9",
+   "problem": "science-tcs-snake-in-the-box-9",
+   "name": "Snake-in-the-box in the 9-dimensional hypercube",
+   "area": "theoretical_computer_science",
+   "direction": "maximize",
+   "record": {
+    "value": 191,
+    "holder": "mixed",
+    "by": "People with AI"
+   },
+   "human": {
+    "value": 190,
+    "by": "E. Wynn (construction from lower-dimensional snakes)",
+    "year": 2012
+   },
+   "approaches": [],
+   "statement": "The longest known snake in Q_9 has 191 edges (131 inequivalent examples), improving the previous record 190 (Wynn 2012); the exact value is known only up to dimension 8.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 161.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-tcs-sorting-network-16",
+   "problem": "sorting-networks-few-comparators",
+   "name": "Size-efficient sorting networks on 16 wires",
+   "area": "theoretical_computer_science",
+   "direction": "minimize",
+   "record": {
+    "value": 60,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 60,
+    "by": "M. W. Green (handcrafted network, described in Knuth TAOCP vol. 3); the listed network matches its size and depth",
+    "year": 1969
+   },
+   "approaches": [],
+   "statement": "The smallest known 16-input sorting network uses 60 comparators; the optimal size is open (the list gives bounds 57..60).",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 63.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-tcs-sorting-network-17",
+   "problem": "sorting-networks-few-comparators",
+   "name": "Size-efficient sorting networks on 17 wires",
+   "area": "theoretical_computer_science",
+   "direction": "minimize",
+   "record": {
+    "value": 71,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 71,
+    "by": "V. K. Valsalam and R. Miikkulainen (symmetry-based evolutionary search, a human-designed algorithm)",
+    "year": 2013
+   },
+   "approaches": [],
+   "statement": "The smallest known 17-input sorting network uses 71 comparators; the optimal size is open.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 79.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-tcs-sorting-network-18",
+   "problem": "sorting-networks-few-comparators",
+   "name": "Size-efficient sorting networks on 18 wires",
+   "area": "theoretical_computer_science",
+   "direction": "minimize",
+   "record": {
+    "value": 77,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 77,
+    "by": "B. Dobbelaere (SorterHunter search program)",
+    "year": null
+   },
+   "approaches": [],
+   "statement": "The smallest known 18-input sorting network uses 77 comparators; the optimal size is open.",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 89.0,
+    "status": "below",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-tournament-four-dominated",
+   "problem": "science-tournament-four-dominated",
+   "name": "Small tournaments in which every four vertices have a common dominator (Schütte's problem, k = 4)",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": 67,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 67,
+    "by": "Paley tournament QR(67) (Graham and Spencer 1971)",
+    "year": 1971
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": 67.0,
+    "status": "matched",
+    "verified": null
+   }
+  },
+  {
+   "id": "science-triangle-free-dense-halves-20",
+   "problem": "science-triangle-free-dense-halves-20",
+   "name": "Triangle-free graphs on 20 vertices whose every half is dense",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": 8,
+    "holder": "human",
+    "by": "People"
+   },
+   "human": {
+    "value": 8,
+    "by": "balanced blow-up of the 5-cycle (Erdős)",
+    "year": null
+   },
+   "approaches": [],
+   "statement": "",
+   "arena": null
+  },
+  {
+   "id": "",
+   "problem": "Autocorrelation constant C1d, upper bound",
+   "name": "Autocorrelation constant C1d, upper bound",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": "1.451304858",
+    "holder": "human",
+    "by": "Kir2026"
+   },
+   "human": {
+    "value": null,
+    "by": null,
+    "year": null
+   },
+   "approaches": [
+    {
+     "name": "AlphaEvolve",
+     "value": "1.459989047"
+    },
+    {
+     "name": "SCiEL",
+     "value": "1.457854885"
+    }
+   ],
+   "statement": "merged in Tao's table, lowered since",
+   "url": "https://github.com/teorth/optimizationproblems/pull/248",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": "1.457854885",
+    "status": "set",
+    "verified": "merged in Tao's table, lowered since"
+   }
+  },
+  {
+   "id": "",
+   "problem": "Ramsey multiplicity of K6 (89c), upper bound",
+   "name": "Ramsey multiplicity of K6 (89c), upper bound",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": "0.7406983191·2⁻¹⁴",
+    "holder": "mixed",
+    "by": "Jac2026"
+   },
+   "human": {
+    "value": null,
+    "by": null,
+    "year": null
+   },
+   "approaches": [
+    {
+     "name": "Claude Code",
+     "value": "0.7422548616·2⁻¹⁴"
+    },
+    {
+     "name": "Franek 2002",
+     "value": "0.744513802·2⁻¹⁴"
+    },
+    {
+     "name": "SCiEL",
+     "value": "0.7422042116·2⁻¹⁴"
+    }
+   ],
+   "statement": "merged in Tao's table, lowered since",
+   "url": "https://github.com/teorth/optimizationproblems/pull/331",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": "0.7422042116·2⁻¹⁴",
+    "status": "set",
+    "verified": "merged in Tao's table, lowered since"
+   }
+  },
+  {
+   "id": "",
+   "problem": "Maximal-function constant 47, lower bound",
+   "name": "Maximal-function constant 47, lower bound",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": "1.7069150840",
+    "holder": "mixed",
+    "by": "Weill 2026"
+   },
+   "human": {
+    "value": null,
+    "by": null,
+    "year": null
+   },
+   "approaches": [
+    {
+     "name": "GPT-6 Astra and Claude",
+     "value": "1.70311"
+    },
+    {
+     "name": "SCiEL",
+     "value": "1.7032090736"
+    }
+   ],
+   "statement": "merged in Tao's table, raised since",
+   "url": "https://github.com/teorth/optimizationproblems/pull/468",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": "1.7032090736",
+    "status": "set",
+    "verified": "merged in Tao's table, raised since"
+   }
+  },
+  {
+   "id": "",
+   "problem": "Thick knot 22b, upper bound",
+   "name": "Thick knot 22b, upper bound",
+   "area": "mathematics",
+   "direction": "minimize",
+   "record": {
+    "value": "7.087559024",
+    "holder": "mixed",
+    "by": "Pinho 2026"
+   },
+   "human": {
+    "value": null,
+    "by": null,
+    "year": null
+   },
+   "approaches": [
+    {
+     "name": "a researcher",
+     "value": "7.090412"
+    },
+    {
+     "name": "SCiEL",
+     "value": "7.087662112"
+    }
+   ],
+   "statement": "merged in Tao's table, lowered since",
+   "url": "https://github.com/teorth/optimizationproblems/pull/342",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": "7.087662112",
+    "status": "set",
+    "verified": "merged in Tao's table, lowered since"
+   }
+  },
+  {
+   "id": "",
+   "problem": "Circles in rectangles, seven aspect ratios",
+   "name": "Circles in rectangles, seven aspect ratios",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": "700+ sizes",
+    "holder": "ai",
+    "by": "SCiEL"
+   },
+   "human": {
+    "value": null,
+    "by": null,
+    "year": null
+   },
+   "approaches": [
+    {
+     "name": "Packomania 2010",
+     "value": ""
+    }
+   ],
+   "statement": "verified in exact arithmetic",
+   "url": "http://www.packomania.com/",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": "700+ sizes",
+    "status": "above",
+    "verified": "verified in exact arithmetic"
+   }
+  },
+  {
+   "id": "",
+   "problem": "Circles in an isosceles right triangle",
+   "name": "Circles in an isosceles right triangle",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": "101 of 150 sizes",
+    "holder": "ai",
+    "by": "SCiEL"
+   },
+   "human": {
+    "value": null,
+    "by": null,
+    "year": null
+   },
+   "approaches": [
+    {
+     "name": "Packomania 2011",
+     "value": ""
+    }
+   ],
+   "statement": "verified in exact arithmetic",
+   "url": "http://www.packomania.com/",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": "101 of 150 sizes",
+    "status": "above",
+    "verified": "verified in exact arithmetic"
+   }
+  },
+  {
+   "id": "",
+   "problem": "Circles in a quarter disc",
+   "name": "Circles in a quarter disc",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": "392 sizes",
+    "holder": "ai",
+    "by": "SCiEL"
+   },
+   "human": {
+    "value": null,
+    "by": null,
+    "year": null
+   },
+   "approaches": [
+    {
+     "name": "Packomania 2011",
+     "value": ""
+    }
+   ],
+   "statement": "verified in exact arithmetic",
+   "url": "https://www.packomania.com/ccq/ccq.html",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": "392 sizes",
+    "status": "above",
+    "verified": "verified in exact arithmetic"
+   }
+  },
+  {
+   "id": "",
+   "problem": "Circles in a semicircle",
+   "name": "Circles in a semicircle",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": "116 of 151 sizes",
+    "holder": "ai",
+    "by": "SCiEL"
+   },
+   "human": {
+    "value": null,
+    "by": null,
+    "year": null
+   },
+   "approaches": [
+    {
+     "name": "Packomania 2026, with S. Hogan",
+     "value": ""
+    }
+   ],
+   "statement": "verified in exact arithmetic",
+   "url": "https://www.packomania.com/csc/csc.html",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": "116 of 151 sizes",
+    "status": "above",
+    "verified": "verified in exact arithmetic"
+   }
+  },
+  {
+   "id": "",
+   "problem": "Circles in a pentagon",
+   "name": "Circles in a pentagon",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": "85 of 101 sizes",
+    "holder": "ai",
+    "by": "SCiEL"
+   },
+   "human": {
+    "value": null,
+    "by": null,
+    "year": null
+   },
+   "approaches": [
+    {
+     "name": "Packomania 2026",
+     "value": ""
+    }
+   ],
+   "statement": "verified in exact arithmetic",
+   "url": "https://www.packomania.com/cpt/cpt.html",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": "85 of 101 sizes",
+    "status": "above",
+    "verified": "verified in exact arithmetic"
+   }
+  },
+  {
+   "id": "",
+   "problem": "Spherical codes, dimensions 8 to 14",
+   "name": "Spherical codes, dimensions 8 to 14",
+   "area": "mathematics",
+   "direction": "maximize",
+   "record": {
+    "value": "42 of 49 codes",
+    "holder": "ai",
+    "by": "SCiEL"
+   },
+   "human": {
+    "value": null,
+    "by": null,
+    "year": null
+   },
+   "approaches": [
+    {
+     "name": "H. Cohn's table 2026",
+     "value": ""
+    }
+   ],
+   "statement": "verified in exact arithmetic",
+   "url": "https://cohn.mit.edu/spherical-codes/",
+   "arena": {
+    "system": "SCiEL",
+    "model": "Qwen3.8-27B",
+    "value": "42 of 49 codes",
+    "status": "above",
+    "verified": "verified in exact arithmetic"
+   }
+  }
+ ]
+}

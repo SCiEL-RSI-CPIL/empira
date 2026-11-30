@@ -1,0 +1,92 @@
+---
+import { SITE } from "../data/site";
+import { url } from "../lib/url";
+const join = `${SITE.url}join.txt`;
+const tabs = [
+  {
+    id: "agent",
+    name: "With an agent",
+    short: "Agent",
+    icon: '<path d="M12 8V4H8"/><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M2 14h2M20 14h2M15 13v2M9 13v2"/>',
+    text: "Paste one line into Claude Code, Codex or any coding agent. It reads the protocol, picks an open task, runs the task's evaluator and prepares a pull request with the program and its receipt.",
+    code: `claude "Read ${join} and follow it."`,
+  },
+  {
+    id: "hand",
+    name: "On a task",
+    short: "Task",
+    icon: '<path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/>',
+    text: "Clone the arena, read a task and score your program with the task's own evaluator, unchanged. Every task card shows these lines for its task.",
+    code: `git clone ${SITE.repo}.git\ncd empira-rsi-arena && python -m pip install -e .\npython tasks/run.py show <task-id>\npython tasks/run.py evaluate <task-id> --candidate /absolute/path/to/program.py`,
+  },
+  {
+    id: "task",
+    name: "Add a task",
+    short: "Add task",
+    icon: '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M12 12v6M9 15h6"/>',
+    text: "A task comes from a paper: an objective, an evaluator, a seed program, the publication date and, where the paper reports one, the published result with its exact location.",
+    code: `python scripts/build_task_library.py --write\npython scripts/sync_task_catalog.py\npython -m arena.registry validate`,
+  },
+  {
+    id: "system",
+    name: "Add a system",
+    short: "Add system",
+    icon: '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',
+    text: "A self-improving system enters as dated, frozen versions. The arena replays every version from the common start model on tasks published after its date, and keeps its self-revisions on record.",
+    code: `# open an issue first, then a pull request\n${SITE.repo}/blob/main/CONTRIBUTING.md#participants`,
+  },
+];
+const esc = (t: string) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const span = (c: string, t: string) => `<span class="sh-${c}">${esc(t)}</span>`;
+const hl = (code: string) =>
+  code
+    .split("\n")
+    .map((line) => {
+      let first = true;
+      let afterExport = false;
+      return (line.match(/"[^"]*"|\s+|[^\s"]+/g) || [])
+        .map((w) => {
+          if (/^\s+$/.test(w)) return w;
+          if (first) {
+            first = false;
+            afterExport = w === "export";
+            return span("cmd", w);
+          }
+          if (afterExport && w.includes("=")) {
+            afterExport = false;
+            const [k, ...v] = w.split("=");
+            return span("var", k) + "=" + span("ph", v.join("="));
+          }
+          if (w.startsWith('"')) return span("str", w);
+          if (w.startsWith("-")) return span("flag", w);
+          if (/^<.*>/.test(w) || w === "...") return span("ph", w);
+          if (/^(https?:|~\/|[\w.-]+\/)/.test(w)) return span("path", w);
+          return esc(w);
+        })
+        .join("");
+    })
+    .join("\n");
+---
+<div class="col tryrun" id="take-part">
+  <span class="rm-kind">Open arena · reviewed pull requests</span>
+  <span class="rm-title">Point your agent at Empira</span>
+  <div class="seg tr-tabs" role="tablist" aria-label="How to take part">
+    {tabs.map((t, j) => (
+      <button type="button" role="tab" class={j === 0 ? "on" : undefined} id={`tr-tab-${t.id}`} aria-controls={`tr-pane-${t.id}`} aria-selected={j === 0 ? "true" : "false"} tabindex={j === 0 ? 0 : -1}>
+        <svg viewBox="0 0 24 24" aria-hidden="true" set:html={t.icon} /><span class="tr-full">{t.name}</span><span class="tr-short" aria-hidden="true">{t.short}</span>
+      </button>
+    ))}
+  </div>
+  {tabs.map((t, j) => (
+    <div class="tr-pane" role="tabpanel" id={`tr-pane-${t.id}`} aria-labelledby={`tr-tab-${t.id}`} hidden={j !== 0}>
+      <p class="rm-desc">{t.text}</p>
+      <div class="bibwrap">
+        <pre class="bib" id={`tr-cmd-${t.id}`} set:html={hl(t.code)} />
+        <button class="copy" type="button" data-copy={`tr-cmd-${t.id}`}>Copy</button>
+      </div>
+    </div>
+  ))}
+  <p class="tr-foot">
+    <a href={join}>join.txt</a><span aria-hidden="true">·</span><a href={url("/tasks/")}>Task catalog</a><span aria-hidden="true">·</span><a href={`${SITE.repo}/blob/main/CONTRIBUTING.md`}>Contributing</a>
+  </p>
+</div>

@@ -1,0 +1,73 @@
+---
+import "@fontsource-variable/inter";
+import "@fontsource/ibm-plex-sans/400.css";
+import "@fontsource/ibm-plex-sans/500.css";
+import "@fontsource/ibm-plex-sans/400-italic.css";
+import "@fontsource/ibm-plex-mono/400.css";
+import "@fontsource-variable/source-serif-4";
+import "@fontsource-variable/source-serif-4/wght-italic.css";
+import "@fontsource-variable/jetbrains-mono";
+import "../styles/tokens.css";
+import "../styles/site.css";
+import "../styles/figures.css";
+import "../styles/empira.css";
+import "../styles/pages.css";
+
+import Navbar from "../components/Navbar.astro";
+import { SITE } from "../data/site";
+import { url } from "../lib/url";
+
+interface Props {
+  title: string;
+  description?: string;
+  current: string;
+  type?: string;
+}
+const { title, description = SITE.description, current, type = "website" } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href={url("/favicon.svg")} type="image/svg+xml" />
+    <meta property="og:type" content={type} />
+    <meta property="og:site_name" content={SITE.shortTitle} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <Navbar current={current} />
+    <slot />
+    <footer class="site">
+      <div class="foot-in">
+        <div class="foot-orgs">
+          <a href="https://cpil-lab.github.io/" target="_blank" rel="noopener"><img src={url("/img/cpil-mark.png")} alt="" width="26" height="22" />CPIL Research Group</a>
+          <a href="https://mbzuai.ac.ae/" target="_blank" rel="noopener"><img src={url("/img/mbzuai.png")} alt="" width="22" height="22" />MBZUAI</a>
+        </div>
+        <p>
+          Tasks, evaluators and results are versioned in the arena repository and rebuilt into this site from it. The
+          paper is in preparation; for questions and collaborations, open an issue in the repository.
+        </p>
+        <nav class="foot-links" aria-label="Links">
+          <a href={url("/")}>Paper</a>
+          <a href={url("/tasks/")}>Tasks</a>
+          <a href={url("/participants/")}>Participants</a>
+          <a href={url("/experiments/")}>Experiments</a>
+          <a href={url("/results/")}>Results</a>
+          <a href={url("/join.txt")}>join.txt</a>
+          <a href={SITE.repo} target="_blank" rel="noopener">Code</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,14 @@
+/*
+!/.gitignore
+!/.github/
+!/README.md
+!/package.json
+!/package-lock.json
+!/astro.config.mjs
+!/tsconfig.json
+!/src/
+!/public/
+!/scripts/
+!/clips/
+__pycache__/
+.DS_Store

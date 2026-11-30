@@ -1,0 +1,18 @@
+---
+import { url } from "../../lib/url";
+import Figure from "../Figure.astro";
+---
+<Figure width="wide" title="Records on tasks with a published result" sub="Each tile is one Empira task. Hover for the record and who holds it, click for its card.">
+  <Fragment slot="controls">
+    <div class="seg" id="tiles-field"></div>
+  </Fragment>
+  <div class="tile-legend legend" id="tiles-legend"></div>
+  <div class="tiles" id="tiles"></div>
+  <Fragment slot="caption">
+    <b>Figure 3.</b> Every tile is an Empira task whose source reports a result, by people or by an earlier system such
+    as AlphaEvolve. Its colour compares that result with the arena record: the best value any system has reached under
+    the task's own evaluator, in a run published in the arena (matched: within a relative 10<sup>−6</sup>). ✓ marks
+    records re-checked outside the run; the others are evaluator values. Results from any system are welcome:
+    <a href={url("/join.txt")}>join.txt</a> describes how to submit one. Hover a tile for the record and its holder.
+  </Fragment>
+</Figure>
