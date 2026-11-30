@@ -1,0 +1,130 @@
+---
+import Base from "../layouts/Base.astro";
+import PageHead from "../components/page/PageHead.astro";
+import Stats from "../components/page/Stats.astro";
+import data from "../data/gen/experiments.json";
+import outcomes from "../../public/data/outcomes.json";
+import { url, fmt } from "../lib/url";
+
+const NAMES: Record<string, string> = {
+  "miprov2-gateway-gsm8k": "MIPROv2",
+  "gepa-gateway-gsm8k": "GEPA",
+  "promptagent-penguins-gateway": "PromptAgent",
+  "coevo-observed-v2": "CoEvo",
+  coevo: "CoEvo",
+  "darwinian-evolver-gateway": "Darwinian Evolver",
+  loongflow: "LoongFlow",
+  codeevolve: "CodeEvolve",
+  hsevo: "HSEvo",
+  reevo: "ReEvo",
+  base: "Base model",
+  evox: "EvoX",
+  meoh: "MEoH",
+  openevolve: "OpenEvolve",
+  adaevolve: "AdaEvolve",
+  eoh: "EoH",
+  "aflow-gateway-gsm8k-v1": "AFlow",
+  shinka: "ShinkaEvolve",
+};
+const name = (id: string) => NAMES[id] || id;
+const minutes = (s: number | null) => (s === null ? "–" : s < 60 ? `${Math.round(s)} s` : `${Math.round(s / 60)} min`);
+
+type Point = { system: string; model: string; state: string; seed_score: number | null; best_score: number | null; wall_seconds: number | null };
+const shared = data.cohorts
+  .filter((c) => !c.task_id.startsWith("reference"))
+  .map((c) => {
+    const sign = c.direction === "minimize" ? 1 : -1;
+    const points = (c.points as Point[]).filter((p) => p.state === "completed").sort((a, b) => sign * ((a.best_score ?? 0) - (b.best_score ?? 0)));
+    return { ...c, points };
+  })
+  .filter((c) => c.points.length > 1);
+
+type Native = { system: string; model: string; state: string; task_name: string; metric: string; seed_score: number | null; best_score: number | null; wall_seconds: number | null };
+const groups = new Map<string, Native[]>();
+for (const r of data.native as Native[]) {
+  if (r.state !== "completed") continue;
+  const key = `${name(r.system)}|${r.task_name}`;
+  groups.set(key, [...(groups.get(key) || []), r]);
+}
+const native = [...groups.entries()]
+  .map(([key, rs]) => {
+    const [system, task] = key.split("|");
+    const best = rs.reduce((a, b) => ((b.best_score ?? -Infinity) > (a.best_score ?? -Infinity) ? b : a));
+    return { system, task, metric: rs[0].metric, runs: rs.length, models: new Set(rs.map((r) => r.model)).size, seed: rs[0].seed_score, best: best.best_score, wall: best.wall_seconds };
+  })
+  .sort((a, b) => a.task.localeCompare(b.task) || (b.best ?? 0) - (a.best ?? 0));
+const tasks = [...new Set(native.map((n) => n.task))];
+
+const ran = outcomes.tasks.filter((t) => t.systems.length > 0);
+const runs = ran.reduce((n, t) => n + t.systems.reduce((m, s) => m + (s.runs || 0), 0), 0);
+const pilots = native.reduce((n, r) => n + r.runs, 0) + shared.reduce((n, c) => n + c.points.length, 0);
+---
+<Base title="Experiments · Empira" current="experiments" description="Runs of self-improving systems in the arena: shared tasks, their own benchmarks and the runs behind the results.">
+  <PageHead kicker="Empira · Experiments" title="Experiments" sub="Runs of self-improving systems under the arena's evaluators: on the arena's tasks, on a shared task across models, and on the benchmarks each system was built for." />
+  <main class="article" id="main">
+    <div class="wide">
+      <Stats items={[
+        { value: runs, name: "Runs on arena tasks", sub: `on ${ran.length} tasks` },
+        { value: outcomes.systems.length, name: "Systems on arena tasks", sub: outcomes.systems.join(" · ") },
+        { value: pilots, name: "Integration runs", sub: `${new Set(native.map((n) => n.system)).size + shared.length} systems, ${data.summary.models} models` },
+      ]} />
+    </div>
+
+    <p>
+      Every run starts from the task's seed program and is scored by the task's own evaluator. The runs on arena tasks are
+      compared with the published result of each task on the <a href={url("/results/")}>Results</a> page. The integration
+      runs below bring each framework into the arena on a task of its own before it runs on the catalog.
+    </p>
+
+    {shared.map((c) => (
+      <figure class="figure wide">
+        <div class="figbar"><p class="ftitle">{c.task_name.replace(/^Alphaevolve (\w)/, (_, a: string) => a.toUpperCase())}, across models</p><p class="fsub">One system, one task and one evaluator; only the model changes.</p></div>
+        <div class="tablewrap">
+          <table class="board cat-t exp-a">
+            <thead><tr><th>System</th><th>Model</th><th class="n">Seed</th><th class="n">Best</th><th class="n">Wall time</th></tr></thead>
+            <tbody>
+              {c.points.map((p, i) => (
+                <tr>
+                  <td>{name(p.system)}</td>
+                  <td class="mono">{p.model}</td>
+                  <td class="n">{fmt(p.seed_score)}</td>
+                  <td class={`n${i === 0 ? " w-above" : ""}`}>{fmt(p.best_score)}</td>
+                  <td class="n">{minutes(p.wall_seconds)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </figure>
+    ))}
+
+    <figure class="figure wide">
+      <div class="figbar"><p class="ftitle">Systems on their own tasks</p><p class="fsub">Each framework on the benchmark it was built for, with its own metric, across the arena's models.</p></div>
+      <div class="tablewrap">
+        <table class="board cat-t exp-b">
+          <thead><tr><th>System</th><th>Metric</th><th class="n">Runs</th><th class="n">Seed</th><th class="n">Best</th><th class="n">Wall time</th></tr></thead>
+          <tbody>
+            {tasks.map((task) => (
+              <>
+                <tr class="grp"><td colspan="6">{task}</td></tr>
+                {native.filter((n) => n.task === task).map((n) => (
+                  <tr>
+                    <td>{n.system}</td>
+                    <td class="mono">{n.metric}</td>
+                    <td class="n">{n.runs}</td>
+                    <td class="n">{fmt(n.seed)}</td>
+                    <td class="n"><b>{fmt(n.best)}</b></td>
+                    <td class="n">{minutes(n.wall)}</td>
+                  </tr>
+                ))}
+              </>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <figcaption>
+        <b>Reading the tables.</b> {data.notes[1]} {data.notes[5]} Wall time is that of the best run.
+      </figcaption>
+    </figure>
+  </main>
+</Base>

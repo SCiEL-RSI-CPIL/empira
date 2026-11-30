@@ -1,0 +1,16 @@
+---
+interface Props {
+  kicker: string;
+  title: string;
+  sub?: string;
+  back?: { href: string; label: string };
+}
+const { kicker, title, sub, back } = Astro.props;
+---
+<header class="masthead pagehead">
+  {back && <p class="ph-backrow"><a class="ph-back" href={back.href}>← {back.label}</a></p>}
+  <p class="kicker">{kicker}</p>
+  <h1>{title}</h1>
+  {sub && <p class="ph-sub">{sub}</p>}
+  <slot />
+</header>

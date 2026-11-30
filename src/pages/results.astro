@@ -1,0 +1,81 @@
+---
+import Base from "../layouts/Base.astro";
+import PageHead from "../components/page/PageHead.astro";
+import Stats from "../components/page/Stats.astro";
+import outcomes from "../../public/data/outcomes.json";
+import meta from "../data/gen/meta.json";
+import { url, fmt } from "../lib/url";
+
+type Sys = { label: string; model: string; runs: number; best: number | null; outcome?: string | null; program?: string };
+const fields = meta.fields as Record<string, string>;
+const OUTCOME: Record<string, string> = { above: "Above it", matched: "Matched", below: "Below it", none: "No published result" };
+const ORDER = ["above", "matched", "below", "none"];
+
+const rows = outcomes.tasks
+  .filter((t) => t.systems.length > 0)
+  .map((t) => {
+    const sign = t.direction === "minimize" ? 1 : -1;
+    const systems = (t.systems as Sys[]).filter((s) => s.best !== null).sort((a, b) => sign * ((a.best ?? 0) - (b.best ?? 0)));
+    const top = systems[0];
+    const ref = t.reference as { value: number } | null;
+    const outcome = ref ? (systems.find((s) => s.outcome && s.outcome !== "not_run")?.outcome ?? "below") : "none";
+    return { id: t.id, name: t.name, field: t.domain, ref: ref?.value ?? null, top, outcome, direction: t.direction };
+  })
+  .filter((r) => r.top)
+  .sort((a, b) => ORDER.indexOf(a.outcome) - ORDER.indexOf(b.outcome) || a.name.localeCompare(b.name));
+const count = (o: string) => rows.filter((r) => r.outcome === o).length;
+const byField = Object.entries(Object.groupBy(rows, (r) => r.field)).sort((a, b) => (b[1]?.length ?? 0) - (a[1]?.length ?? 0));
+---
+<Base title="Results · Empira" current="results" description="Where the systems running in the arena stand against the published result of each task.">
+  <PageHead kicker="Empira · Results" title="Results" sub="The best value the arena's systems reached on each task they ran on, next to the result its source reports." />
+  <main class="article" id="main">
+    <div class="wide">
+      <Stats items={[
+        { value: rows.length, name: "Tasks with runs", sub: outcomes.systems.join(" · ") },
+        { value: count("above") + count("matched"), name: "At or above the published result", sub: `${count("above")} above, ${count("matched")} matched` },
+        { value: count("below"), name: "Below it so far", sub: "open for any system" },
+        { value: count("none"), name: "Without a published result", sub: "the arena's value is the first" },
+      ]} />
+    </div>
+    <figure class="figure wide catalog" id="results">
+      <div class="cat-bar">
+        <div class="seg" data-filter="outcome">
+          <button data-v="" class="on">All <span>{rows.length}</span></button>
+          {ORDER.map((o) => <button data-v={o}>{OUTCOME[o]} <span>{count(o)}</span></button>)}
+        </div>
+      </div>
+      <div class="chips-row" data-filter="field">
+        <button data-v="" class="on">All fields</button>
+        {byField.map(([k, v]) => <button data-v={k}>{fields[k] || k} <span>{v?.length}</span></button>)}
+      </div>
+      <div class="tablewrap">
+        <table class="board cat-t res-t">
+          <thead><tr><th>Task</th><th>Field</th><th class="n">Published</th><th class="n">Best in the arena</th><th>System</th><th>Outcome</th></tr></thead>
+          <tbody>
+            {rows.map((r) => (
+              <tr data-outcome={r.outcome} data-field={r.field}>
+                <td><a href={url(`/tasks/${r.id}/`)}>{r.name}</a></td>
+                <td>{fields[r.field] || r.field}</td>
+                <td class="n">{fmt(r.ref)}</td>
+                <td class="n"><b>{fmt(r.top.best)}</b></td>
+                <td>{r.top.program ? <a href={r.top.program} target="_blank" rel="noopener">{r.top.label}</a> : r.top.label}<span class="cat-id">{r.top.model}</span></td>
+                <td>{r.outcome === "none" ? <span class="dim">–</span> : <span class={`fr-st s-${r.outcome}`}>{OUTCOME[r.outcome]}</span>}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <button type="button" class="cat-more" hidden>Show more</button>
+      <p class="cat-count" aria-live="polite"></p>
+      <figcaption>
+        <b>Outcomes.</b> A value counts only under the task's own evaluator. <i>Matched</i> is within {outcomes.match_tolerance}
+        of the published result in the task's direction; results above it are re-checked outside the run before the task
+        card marks them. Records on open problems, held by people and by other systems, are on the
+        <a href={url("/#board")}>frontier board</a>.
+      </figcaption>
+    </figure>
+  </main>
+  <script>
+    import "../scripts/results";
+  </script>
+</Base>

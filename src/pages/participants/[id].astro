@@ -1,0 +1,68 @@
+---
+import Base from "../../layouts/Base.astro";
+import PageHead from "../../components/page/PageHead.astro";
+import Stats from "../../components/page/Stats.astro";
+import people from "../../data/gen/participants.json";
+import tasks from "../../data/gen/tasks.json";
+import meta from "../../data/gen/meta.json";
+import { url } from "../../lib/url";
+
+type Person = (typeof people)[number];
+
+export function getStaticPaths() {
+  return people.map((p) => ({ params: { id: p.id }, props: { p } }));
+}
+
+const { p } = Astro.props as { p: Person };
+const fields = meta.fields as Record<string, string>;
+const byId = new Map(tasks.map((t) => [t.id, t]));
+const mine = p.tasks.map((id) => byId.get(id)).filter((t) => t !== undefined);
+const inFields = new Set(mine.map((t) => t.field)).size;
+const published = mine.filter((t) => t.reference).length;
+---
+<Base title={`${p.name} · Empira`} current="participants" description={p.description}>
+  <PageHead back={{ href: url("/participants/"), label: "Participants" }} kicker={p.family || "Self-improving system"} title={p.name} sub={p.by || undefined} />
+  <main class="article" id="main">
+    <p class="lede">{p.description}</p>
+
+    <div class="wide">
+      <Stats items={[
+        { value: mine.length || "–", name: "Tasks from its papers", sub: inFields ? `in ${inFields} field${inFields > 1 ? "s" : ""}` : "none in the arena yet" },
+        { value: published || "–", name: "With a published result", sub: "to compare against" },
+        { value: p.registered ? "Registered" : "From the literature", name: "Status in the arena", sub: p.registered ? "a pinned version can run" : "open for registration" },
+      ]} />
+    </div>
+
+    {p.papers.length > 0 && (
+      <>
+        <h2>Papers</h2>
+        <ul class="papers">
+          {p.papers.map((x) => <li>{x.url ? <a href={x.url} target="_blank" rel="noopener">{x.title}</a> : x.title}<span> · {[x.venue, x.year].filter(Boolean).join(", ")}</span></li>)}
+        </ul>
+      </>
+    )}
+    {p.code.length > 0 && (
+      <p class="runnote"><span class="rl">Code</span>{p.code.map((c, i) => <>{i > 0 && " · "}<a href={c.url} target="_blank" rel="noopener">{c.url.replace(/^https?:\/\/(www\.)?/, "")}</a></>)}</p>
+    )}
+
+    {mine.length > 0 && (
+      <figure class="figure wide">
+        <div class="figbar"><p class="ftitle">Its problems in the arena</p><p class="fsub">Tasks built from the problems {p.name} was evaluated on, now open to every system under one evaluator.</p></div>
+        <div class="tablewrap">
+          <table class="board cat-t">
+            <thead><tr><th>Task</th><th>Field</th><th>Result</th></tr></thead>
+            <tbody>
+              {mine.map((t) => (
+                <tr>
+                  <td><a href={url(`/tasks/${t.id}/`)}>{t.name}</a></td>
+                  <td>{fields[t.field] || t.field}</td>
+                  <td class="cat-res">{t.reference && <span class="cat-ref">Published</span>}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </figure>
+    )}
+  </main>
+</Base>

@@ -1,0 +1,61 @@
+---
+import Base from "../../layouts/Base.astro";
+import PageHead from "../../components/page/PageHead.astro";
+import Stats from "../../components/page/Stats.astro";
+import people from "../../data/gen/participants.json";
+import { url } from "../../lib/url";
+
+const families = [...new Set(people.map((p) => p.family || "Other"))]
+  .map((f) => [f, people.filter((p) => (p.family || "Other") === f).length] as const)
+  .sort((a, b) => b[1] - a[1]);
+const sorted = [...people].sort((a, b) => b.tasks.length - a.tasks.length || a.name.localeCompare(b.name));
+const tasks = new Set(people.flatMap((p) => p.tasks)).size;
+const year = (p: (typeof people)[number]) => Math.max(0, ...p.papers.map((x) => x.year || 0)) || null;
+---
+<Base title="Participants · Empira" current="participants" description="The self-improving systems of the arena, their papers and the problems they were evaluated on.">
+  <PageHead kicker="Empira · Participants" title="Participants" sub="Self-improving systems from the literature and the problems their papers report. Each system can enter the arena as dated, frozen versions." />
+  <main class="article" id="main">
+    <div class="wide">
+      <Stats items={[
+        { value: people.length, name: "Systems", sub: "read from their papers and code" },
+        { value: families.length, name: "Method families", sub: "what each search builds on" },
+        { value: tasks, name: "Tasks from their papers", sub: "the problems they were judged on" },
+        { value: people.filter((p) => p.registered).length, name: "Registered to run", sub: "with a pinned version" },
+      ]} />
+    </div>
+    <figure class="figure wide catalog" id="people">
+      <div class="cat-bar">
+        <label class="cat-search"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input type="search" placeholder="Search systems" aria-label="Search systems" /></label>
+      </div>
+      <div class="chips-row" data-filter="family">
+        <button data-v="" class="on">All families</button>
+        {families.map(([f, n]) => <button data-v={f}>{f} <span>{n}</span></button>)}
+      </div>
+      <div class="tablewrap">
+        <table class="board cat-t ppl-t">
+          <thead><tr><th>System</th><th>Family</th><th>From</th><th class="n">Year</th><th class="n">Tasks</th></tr></thead>
+          <tbody>
+            {sorted.map((p) => (
+              <tr data-family={p.family || "Other"} data-q={`${p.name} ${p.by || ""} ${p.description}`.toLowerCase()}>
+                <td><a href={url(`/participants/${p.id}/`)}>{p.name}</a><span class="cat-id">{p.description}</span></td>
+                <td>{p.family || "Other"}</td>
+                <td class="ppl-by">{p.by || "–"}</td>
+                <td class="n">{year(p) ?? "–"}</td>
+                <td class="n">{p.tasks.length || "–"}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="cat-count" aria-live="polite"></p>
+      <figcaption>
+        <b>Participants.</b> Systems are read from the Human Harness Corpus: their papers, institutions and released code.
+        <i>Tasks</i> counts the arena tasks built from each system's papers. A system enters the arena through an issue and a
+        pull request; see <a href={url("/join.txt")}>join.txt</a>.
+      </figcaption>
+    </figure>
+  </main>
+  <script>
+    import "../../scripts/people";
+  </script>
+</Base>

@@ -1,0 +1,57 @@
+---
+import Base from "../../layouts/Base.astro";
+import PageHead from "../../components/page/PageHead.astro";
+import Stats from "../../components/page/Stats.astro";
+import meta from "../../data/gen/meta.json";
+import { url } from "../../lib/url";
+
+const fields = Object.entries(meta.field_counts).sort((a, b) => b[1] - a[1]);
+const origins = Object.entries(meta.origin_counts).sort((a, b) => b[1] - a[1]);
+const label = meta.fields as Record<string, string>;
+const source = meta.origins as Record<string, string>;
+---
+<Base title="Tasks · Empira" current="tasks" description={`${meta.tasks.toLocaleString("en-US")} scientific tasks, each with its own evaluator, from papers, maintained records and prize banks.`}>
+  <PageHead kicker="Empira · Tasks" title="Tasks" sub="Every task is a package from the scientific literature: an objective, its own evaluator, a seed program and, where the source reports one, a published result." />
+  <main class="article" id="main">
+    <div class="wide">
+      <Stats items={[
+        { value: meta.tasks, name: "Tasks", sub: `in ${fields.length - 1} fields` },
+        { value: meta.published, name: "With a published result", sub: "a record or a value with its source" },
+        { value: meta.origin_counts.open, name: "Open instances", sub: "from maintained tables of records" },
+        { value: meta.origin_counts.corpus, name: "From self-improving systems", sub: "the problems their papers report" },
+      ]} />
+    </div>
+    <figure class="figure wide catalog" id="catalog" data-src={url("/data/tasks.json")} data-base={url("/tasks/")} data-fields={JSON.stringify(label)} data-origins={JSON.stringify(source)}>
+      <div class="cat-bar">
+        <label class="cat-search"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input type="search" placeholder="Search tasks" aria-label="Search tasks" /></label>
+      </div>
+      <div class="chips-row" data-filter="origin">
+        <button data-v="" class="on">All sources</button>
+        {origins.map(([k, n]) => <button data-v={k}>{source[k]} <span>{n}</span></button>)}
+      </div>
+      <div class="chips-row" data-filter="field">
+        <button data-v="" class="on">All fields</button>
+        {fields.map(([k, n]) => <button data-v={k}>{label[k]} <span>{n}</span></button>)}
+      </div>
+      <div class="cat-meta">
+        <label class="cat-toggle"><input type="checkbox" data-filter="ref" /> With a published result</label>
+        <p class="cat-count" aria-live="polite"></p>
+      </div>
+      <div class="tablewrap">
+        <table class="board cat-t">
+          <thead><tr><th>Task</th><th>Field</th><th>Source</th><th>Protocol</th><th>Result</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <button type="button" class="cat-more" hidden>Show more</button>
+      <figcaption>
+        <b>Protocol.</b> <i>Original</i> runs the upstream code of the paper; <i>recreated, verified</i> reimplements the task
+        and checks it against the paper's numbers; <i>recreated</i> reimplements it from the paper's description, so its
+        scores compare within the arena. Each task links to its card.
+      </figcaption>
+    </figure>
+  </main>
+  <script>
+    import "../../scripts/catalog";
+  </script>
+</Base>

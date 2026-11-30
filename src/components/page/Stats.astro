@@ -1,0 +1,16 @@
+---
+interface Props {
+  items: { value: string | number; name: string; sub?: string }[];
+}
+const { items } = Astro.props;
+const show = (v: string | number) => (typeof v === "number" ? v.toLocaleString("en-US") : v);
+---
+<div class={`stat-cards ph-stats n${items.length}`}>
+  {items.map((s) => (
+    <div class="stat-card">
+      <p class="sc-name">{s.name}</p>
+      <p class="sc-big"><span class="sc-to">{show(s.value)}</span></p>
+      {s.sub && <p class="sc-sub">{s.sub}</p>}
+    </div>
+  ))}
+</div>

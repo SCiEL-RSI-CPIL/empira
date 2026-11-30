@@ -1,0 +1,145 @@
+---
+import Base from "../../layouts/Base.astro";
+import PageHead from "../../components/page/PageHead.astro";
+import Stats from "../../components/page/Stats.astro";
+import tasks from "../../data/gen/tasks.json";
+import meta from "../../data/gen/meta.json";
+import { SITE } from "../../data/site";
+import { url, fmt } from "../../lib/url";
+
+type Task = (typeof tasks)[number];
+type Run = { label: string; model: string; runs: number; seed: number | null; best: number | null; outcome: string | null; program?: string };
+type Ref = { value: string; by: string; kind: string; url?: string; locator?: string } | null;
+
+export function getStaticPaths() {
+  return tasks.map((task) => ({ params: { id: task.id }, props: { task } }));
+}
+
+const { task } = Astro.props as { task: Task };
+const fields = meta.fields as Record<string, string>;
+const origins = meta.origins as Record<string, string>;
+const protocols = meta.protocols as Record<string, string>;
+const OUTCOME: Record<string, string> = { above: "Above the published result", matched: "Matches it", below: "Below it" };
+const better = task.direction === "minimize" ? "lower is better" : "higher is better";
+const runs = task.runs as Run[];
+const sign = task.direction === "minimize" ? 1 : -1;
+const best = runs.filter((r) => r.best !== null).sort((a, b) => sign * ((a.best ?? 0) - (b.best ?? 0)))[0];
+const ref = task.reference as Ref;
+const line = `claude "Read ${SITE.url}join.txt and work on Empira task ${task.id}."`;
+const local = `python tasks/run.py show ${task.id}\npython tasks/run.py evaluate ${task.id} --candidate /absolute/path/to/program.py`;
+const host = (u: string) => {
+  try {
+    return new URL(u).hostname.replace(/^www\./, "");
+  } catch {
+    return u;
+  }
+};
+const contract = task.contract && task.contract !== task.name && task.contract !== task.description ? task.contract : null;
+const about = task.statement || (task.problem && task.problem !== task.description ? task.problem : null);
+const stats = [
+  {
+    value: ref ? ref.value : "–",
+    name: ref?.kind === "record" ? "Record" : "Published result",
+    sub: ref ? (ref.kind === "record" ? ref.by : "as the source reports it") : "none recorded",
+  },
+  { value: best ? fmt(best.best) : "–", name: "Best in the arena", sub: best ? `${best.label} · ${best.model}` : "not run yet" },
+  { value: task.seed ?? (best ? fmt(best.seed) : "–"), name: "Seed program", sub: better },
+];
+---
+<Base title={`${task.name} · Empira`} current="tasks" description={task.description || task.problem || `${task.name}: an Empira task with its own evaluator.`}>
+  <PageHead back={{ href: url("/tasks/"), label: "Tasks" }} kicker={[fields[task.field] || task.field, task.type].filter(Boolean).join(" · ")} title={task.name} sub={task.description || undefined}>
+    <p class="ph-tags">
+      <span>{protocols[task.protocol] || task.protocol}</span>
+      <span>{origins[task.origin]}</span>
+      <span>{task.ready ? "Ready to run" : "Needs setup"}</span>
+      {task.labels.verification === "exact" && <span>Exact verifier</span>}
+    </p>
+    <p class="ph-id"><code>{task.id}</code></p>
+  </PageHead>
+  <main class="article" id="main">
+    <div class="wide"><Stats items={stats} /></div>
+
+    {about && <p class="lede">{about}</p>}
+
+    {runs.length > 0 && (
+      <figure class="figure wide">
+        <div class="figbar"><p class="ftitle">Runs in the arena</p><p class="fsub">The best value each system reached under this task's evaluator, starting from its seed program.</p></div>
+        <div class="tablewrap">
+          <table class="board cat-t runs-t">
+            <thead><tr><th>System</th><th>Model</th><th class="n">Runs</th><th class="n">Seed</th><th class="n">Best</th><th>Outcome</th><th></th></tr></thead>
+            <tbody>
+              {runs.map((r) => (
+                <tr>
+                  <td><b>{r.label}</b></td>
+                  <td class="mono">{r.model}</td>
+                  <td class="n">{r.runs}</td>
+                  <td class="n">{fmt(r.seed)}</td>
+                  <td class="n"><b>{fmt(r.best)}</b></td>
+                  <td>{r.outcome && OUTCOME[r.outcome] ? <span class={`fr-st s-${r.outcome}`}>{OUTCOME[r.outcome]}</span> : <span class="dim">no published result</span>}</td>
+                  <td>{r.program && <a href={r.program} target="_blank" rel="noopener">Program</a>}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </figure>
+    )}
+
+    {task.approaches.length > 0 && (
+      <figure class="figure wide">
+        <div class="figbar"><p class="ftitle">Who else reached the record</p><p class="fsub">Approaches with a published value on this problem.</p></div>
+        <div class="tablewrap">
+          <table class="board cat-t">
+            <thead><tr><th>Approach</th><th class="n">Value</th></tr></thead>
+            <tbody>{task.approaches.map((a) => <tr><td>{a.name}</td><td class="n">{fmt(a.value)}</td></tr>)}</tbody>
+          </table>
+        </div>
+      </figure>
+    )}
+
+    <h2>How it is scored</h2>
+    <dl class="facts">
+      <dt>Metric</dt>
+      <dd>{task.metric}{task.paperMetric && task.paperMetric !== task.metric && <span class="dim-t"> · in the source: {task.paperMetric}</span>}</dd>
+      <dt>Direction</dt>
+      <dd>{better}</dd>
+      {contract && <><dt>Interface</dt><dd><code>{contract}</code></dd></>}
+      {task.requires.length > 0 && <><dt>Requires</dt><dd>{task.requires.map((r) => r.replace(/^py:/, "")).join(", ")}</dd></>}
+      {task.timeout && <><dt>Time limit</dt><dd>{task.timeout} s per evaluation</dd></>}
+      {ref?.kind === "published" && ref.url && <><dt>Published result</dt><dd><a href={ref.url} target="_blank" rel="noopener">{host(ref.url)}</a>{ref.locator && <span class="dim-t"> · {ref.locator}</span>}</dd></>}
+    </dl>
+
+    {task.sources.length > 0 && (
+      <>
+        <h2>Sources</h2>
+        <ul class="srcs">
+          {task.sources.map((s) => (
+            <li><a href={s.url} target="_blank" rel="noopener">{host(s.url)}</a><span class="src-kind">{s.type}</span>{s.locator && <span class="src-loc">{s.locator}</span>}</li>
+          ))}
+        </ul>
+      </>
+    )}
+
+    {task.papers.length > 0 && (
+      <ul class="papers">
+        {task.papers.map((p) => <li>{p.url ? <a href={p.url} target="_blank" rel="noopener">{p.title}</a> : p.title}{p.year && <span> · {p.year}</span>}</li>)}
+      </ul>
+    )}
+
+    {task.merged.length > 0 && <p class="runnote"><span class="rl">Also evaluated as</span>{task.merged.join(" · ")}</p>}
+
+    <div class="tryrun task-run">
+      <span class="rm-kind">Reviewed pull requests</span>
+      <span class="rm-title">Work on this task</span>
+      <p class="rm-desc">Point an agent at it, or run the evaluator yourself. A result enters through a pull request and is re-checked.</p>
+      <div class="bibwrap"><pre class="bib" id="run-agent">{line}</pre><button class="copy" type="button" data-copy="run-agent">Copy</button></div>
+      <div class="bibwrap"><pre class="bib" id="run-local">{local}</pre><button class="copy" type="button" data-copy="run-local">Copy</button></div>
+      <p class="tr-foot">
+        <a href={`${SITE.repo}/tree/main/tasks/suite/${task.id}`} target="_blank" rel="noopener">Task package</a><span aria-hidden="true">·</span><a href={url("/join.txt")}>join.txt</a>
+      </p>
+    </div>
+  </main>
+  <script>
+    import "../../scripts/page";
+  </script>
+</Base>
