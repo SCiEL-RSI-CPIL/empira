@@ -626,19 +626,36 @@ export async function mount(): Promise<void> {
     });
     renderer.render(scene, camera);
     const placed: DOMRect[] = [];
+    const hits = (b: DOMRect) => b.top < 4 || b.left < 4 || b.right > width - 4 || placed.some((o) => b.left < o.right + 6 && b.right > o.left - 6 && b.top < o.bottom + 4 && b.bottom > o.top - 4);
     for (const l of [...islandLabels].sort((a, b) => islands[b.n].rows.length - islands[a.n].rows.length)) {
+      const isl = islands[l.n];
+      const w = l.el.offsetWidth;
+      const h = l.el.offsetHeight;
       v.copy(l.p);
       v.y = islandY(l.n, clock) + 1.5;
       v.project(camera);
-      const x = ((v.x + 1) / 2) * width;
-      const y = ((1 - v.y) / 2) * height;
-      const w = l.el.offsetWidth;
-      const h = l.el.offsetHeight;
-      const box = new DOMRect(x - w / 2, y - h - 14, w, h + 14);
-      const clash = placed.some((b) => box.left < b.right + 6 && box.right > b.left - 6 && box.top < b.bottom + 4 && box.bottom > b.top - 4);
-      l.el.style.opacity = clash ? "0" : "1";
-      if (!clash) placed.push(box);
-      l.el.style.transform = `translate(${x}px, ${y}px) translate(-50%, -100%)`;
+      const tx = ((v.x + 1) / 2) * width;
+      const ty = ((1 - v.y) / 2) * height;
+      v.set(isl.x - 0.6, islandY(l.n, clock) - 0.4, isl.z + isl.d / 2);
+      v.project(camera);
+      const bx = ((v.x + 1) / 2) * width;
+      const by = ((1 - v.y) / 2) * height;
+      const spots = [
+        [tx - w / 2, ty - h - 14],
+        [bx - w / 2, by + 10],
+        [tx - w * 0.15, ty - h - 14],
+        [tx - w * 0.85, ty - h - 14],
+        [tx - w / 2, ty - 2 * h - 22],
+      ];
+      const k = (width < 600 ? spots.slice(0, 1) : spots).findIndex(([x, y]) => !hits(new DOMRect(x, y, w, h)));
+      l.el.style.opacity = k < 0 ? "0" : "1";
+      if (k < 0) continue;
+      const [x, y] = spots[k];
+      placed.push(new DOMRect(x, y, w, h));
+      l.el.classList.toggle("fw-below", k === 1);
+      l.el.style.setProperty("--sx", `${Math.max(10, Math.min(w - 10, (k === 1 ? bx : tx) - x))}px`);
+      l.el.style.setProperty("--sh", `${k === 4 ? h + 22 : 14}px`);
+      l.el.style.transform = `translate(${x}px, ${y}px)`;
     }
   };
   requestAnimationFrame(frame);
