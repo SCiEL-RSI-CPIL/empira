@@ -37,7 +37,7 @@ const published = mine.filter((t) => t.reference).length;
       <>
         <h2>Papers</h2>
         <ul class="papers">
-          {p.papers.map((x) => <li>{x.url ? <a href={x.url} target="_blank" rel="noopener">{x.title}</a> : x.title}<span> · {[x.venue, x.year].filter(Boolean).join(", ")}</span></li>)}
+          {p.papers.map((x) => <li>{x.url ? <a href={x.url} target="_blank" rel="noopener">{x.title}</a> : x.title}<span>{[x.venue, x.year].filter(Boolean).join(", ")}</span></li>)}
         </ul>
       </>
     )}
@@ -50,13 +50,13 @@ const published = mine.filter((t) => t.reference).length;
         <div class="figbar"><p class="ftitle">Its problems in the arena</p><p class="fsub">Tasks built from the problems {p.name} was evaluated on, now open to every system under one evaluator.</p></div>
         <div class="tablewrap">
           <table class="board cat-t">
-            <thead><tr><th>Task</th><th>Field</th><th>Result</th></tr></thead>
+            <thead><tr><th>Task</th><th>Field</th>{published > 0 && <th>Result</th>}</tr></thead>
             <tbody>
               {mine.map((t) => (
                 <tr>
                   <td><a href={url(`/tasks/${t.id}/`)}>{t.name}</a></td>
                   <td>{fields[t.field] || t.field}</td>
-                  <td class="cat-res">{t.reference && <span class="cat-ref">Published</span>}</td>
+                  {published > 0 && <td class="cat-res">{t.reference && <span class="cat-ref">Published result</span>}</td>}
                 </tr>
               ))}
             </tbody>

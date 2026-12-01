@@ -34,6 +34,7 @@ const host = (u: string) => {
     return u;
   }
 };
+const merged = [...new Set(task.merged)].filter((m) => m !== task.name);
 const contract = task.contract && task.contract !== task.name && task.contract !== task.description ? task.contract : null;
 const about = task.statement || (task.problem && task.problem !== task.description ? task.problem : null);
 const stats = [
@@ -121,12 +122,15 @@ const stats = [
     )}
 
     {task.papers.length > 0 && (
-      <ul class="papers">
-        {task.papers.map((p) => <li>{p.url ? <a href={p.url} target="_blank" rel="noopener">{p.title}</a> : p.title}{p.year && <span> · {p.year}</span>}</li>)}
-      </ul>
+      <>
+        <h2>Papers</h2>
+        <ul class="papers">
+          {task.papers.map((p) => <li>{p.url ? <a href={p.url} target="_blank" rel="noopener">{p.title}</a> : p.title}{p.year && <span>{p.year}</span>}</li>)}
+        </ul>
+      </>
     )}
 
-    {task.merged.length > 0 && <p class="runnote"><span class="rl">Also evaluated as</span>{task.merged.join(" · ")}</p>}
+    {merged.length > 0 && <p class="runnote"><span class="rl">Also evaluated as</span>{merged.join(" · ")}</p>}
 
     <div class="tryrun task-run">
       <span class="rm-kind">Reviewed pull requests</span>

@@ -1,3 +1,73 @@
+.article .figure table.board th,
+.article .figure table.board td {
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  padding: 12px 14px;
+  text-align: left;
+  vertical-align: top;
+  line-height: 1.5;
+}
+.article .figure table.board thead th {
+  background: none;
+  border-bottom: 1px solid var(--ink);
+  padding-top: 0;
+  padding-bottom: 10px;
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.article .figure table.board th:first-child,
+.article .figure table.board td:first-child {
+  padding-left: 0;
+}
+.article .figure table.board th:last-child,
+.article .figure table.board td:last-child {
+  padding-right: 0;
+}
+.article .figure table.board .n {
+  text-align: right;
+}
+.article .figure table.board tr.grp td {
+  padding-top: 22px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule-strong);
+  font-size: var(--fs-xs);
+  font-style: normal;
+  font-weight: 600;
+  color: var(--ink);
+}
+.article .figure table.board td a,
+.article .srcs a,
+.article .papers a,
+.article .runnote a,
+.article .tr-foot a {
+  white-space: normal;
+}
+.article .figure table.board td a::after,
+.article .srcs a::after,
+.article .papers a::after,
+.article .runnote a::after,
+.article .tr-foot a::after,
+.article .ph-back::after {
+  content: none !important;
+}
+.cat-t tr[hidden] {
+  display: none !important;
+}
+.tryrun pre.bib {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.chips-row,
+.catalog .chips-row {
+  justify-content: flex-start;
+}
+.figure .figbar + .tablewrap,
+.figure .figbar + .fa-wrap {
+  margin-top: 14px;
+}
+
 header.pagehead {
   max-width: var(--wide);
   margin: 0 auto;
@@ -266,8 +336,13 @@ td > .cat-id {
   line-height: 1.5;
 }
 .papers li span {
+  flex-basis: 100%;
   color: var(--muted);
   font-size: var(--fs-sm);
+}
+.srcs li,
+.papers li {
+  padding-inline: 0 !important;
 }
 .src-kind {
   font-size: var(--fs-2xs);
@@ -276,6 +351,8 @@ td > .cat-id {
 }
 .src-loc {
   flex-basis: 100%;
+  min-width: 0;
+  overflow-wrap: anywhere;
   font-size: var(--fs-sm);
   color: var(--ink-2);
 }
@@ -312,19 +389,23 @@ td > .cat-id {
   .cat-search {
     max-width: none;
   }
-  .catalog .seg,
+  .article .seg:not(.chips),
   .catalog .chips-row {
     flex-wrap: nowrap;
     overflow-x: auto;
     scrollbar-width: none;
+    max-width: 100%;
+  }
+  .catalog .chips-row {
     margin-inline: calc(-1 * var(--gutter));
     padding-inline: var(--gutter);
+    max-width: none;
   }
-  .catalog .seg::-webkit-scrollbar,
+  .article .seg:not(.chips)::-webkit-scrollbar,
   .catalog .chips-row::-webkit-scrollbar {
     display: none;
   }
-  .catalog .seg button,
+  .article .seg:not(.chips) button,
   .catalog .chips-row button {
     flex: none;
     white-space: nowrap;
@@ -352,7 +433,7 @@ td > .cat-id {
     padding: 12px 0;
     border-bottom: 1px solid var(--rule);
   }
-  .figure table.cat-t td {
+  .article .figure table.cat-t td {
     padding: 0;
     border: 0;
     font-size: var(--fs-xs);
@@ -373,42 +454,102 @@ td > .cat-id {
   .ppl-by {
     max-width: none;
   }
-  .runs-t td:nth-child(4) {
-    display: none;
+  .cat-t.runs-t tr,
+  .cat-t.exp-a tr,
+  .cat-t.exp-b tr {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px 12px;
   }
-  .runs-t td:nth-child(2)::before {
-    content: "Model ";
+  .cat-t.exp-b tr {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
-  .runs-t td:nth-child(3)::before {
-    content: "Runs ";
+  .cat-t.exp-b tr.grp {
+    grid-template-columns: 1fr;
   }
-  .runs-t td:nth-child(5)::before {
-    content: "Best ";
+  .article .figure table.cat-t td.n {
+    text-align: left;
+  }
+  .figure table.runs-t td:nth-child(2),
+  .figure table.exp-a td:nth-child(2),
+  .figure table.exp-b td:nth-child(2) {
+    grid-column: 1 / -1;
+    margin-top: -4px;
+  }
+  .runs-t td:nth-child(n + 3)::before,
+  .exp-a td:nth-child(n + 3)::before,
+  .exp-b td:nth-child(n + 3)::before {
+    display: block;
+    font-size: var(--fs-2xs);
     font-weight: 400;
+    color: var(--muted);
   }
+  .runs-t td:nth-child(3)::before,
+  .exp-b td:nth-child(3)::before {
+    content: "Runs";
+  }
+  .runs-t td:nth-child(4)::before,
   .exp-a td:nth-child(3)::before,
   .exp-b td:nth-child(4)::before {
-    content: "Seed ";
+    content: "Seed";
   }
+  .runs-t td:nth-child(5)::before,
   .exp-a td:nth-child(4)::before,
   .exp-b td:nth-child(5)::before {
-    content: "Best ";
-    font-weight: 400;
+    content: "Best";
   }
   .exp-a td:nth-child(5)::before,
   .exp-b td:nth-child(6)::before {
-    content: "Time ";
+    content: "Wall time";
   }
-  .exp-b td:nth-child(3)::before {
-    content: "Runs ";
+  .runs-t td:nth-child(6) {
+    grid-column: span 2;
+  }
+  .figure table.runs-t td:nth-child(7) {
+    text-align: right;
+  }
+  .runs-t td:nth-child(6)::before,
+  .runs-t td:nth-child(7)::before {
+    content: none;
+  }
+  .figure table.cat-t td.mono {
+    font-family: var(--font-mono);
   }
   .cat-t tr.grp {
     border-bottom: 0;
     padding-bottom: 0;
   }
-  .res-t td:nth-child(2),
-  .res-t td:nth-child(3) {
+  .cat-t.res-t tr {
+    grid-template-columns: auto auto minmax(0, 1fr);
+    align-items: start;
+    gap: 8px 18px;
+  }
+  .res-t td:nth-child(2) {
     display: none;
+  }
+  .figure table.res-t td:nth-child(3),
+  .figure table.res-t td:nth-child(4) {
+    text-align: left;
+  }
+  .res-t td:nth-child(3)::before,
+  .res-t td:nth-child(4)::before {
+    display: block;
+    font-size: var(--fs-2xs);
+    font-weight: 400;
+    color: var(--muted);
+  }
+  .res-t td:nth-child(3)::before {
+    content: "Published";
+  }
+  .res-t td:nth-child(4)::before {
+    content: "Best in the arena";
+  }
+  .res-t td:nth-child(5) {
+    grid-column: 1 / -1;
+    grid-row: 3;
+  }
+  .res-t td:nth-child(6) {
+    justify-self: end;
+    align-self: center;
   }
   .facts {
     grid-template-columns: 1fr;
@@ -425,4 +566,34 @@ td > .cat-id {
 .fr-st.s-ran {
   background: var(--bg-soft);
   color: var(--ink-2);
+}
+
+header.pagehead ~ .article > * {
+  grid-column: wide;
+}
+header.pagehead ~ .article > p {
+  max-width: 760px;
+}
+header.pagehead ~ .article > h2 {
+  margin: 56px 0 14px;
+  font-size: 1.25rem;
+  text-align: left;
+}
+header.pagehead ~ .article > .wide + p {
+  margin-top: 32px;
+}
+header.pagehead ~ .article > .figure {
+  margin: 48px 0 0;
+}
+header.pagehead ~ .article > .figure .tablewrap {
+  margin-bottom: 0;
+}
+header.pagehead ~ .article > .task-run {
+  max-width: 760px;
+}
+@media (max-width: 640px) {
+  header.pagehead ~ .article > h2 {
+    margin-top: 40px;
+    font-size: 1.15rem;
+  }
 }
